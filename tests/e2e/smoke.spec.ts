@@ -106,3 +106,24 @@ test('swiping a flashcard right marks it known', async ({ page }) => {
   await expect(page.getByText(/^Card 2 of/)).toBeVisible();
   await expect(page.getByText('Box 2')).toHaveCount(0); // next card is new
 });
+
+test('works in browsers where scrollTo returns a Promise (Chrome 156+)', async ({ page }) => {
+  // Simulate newer Chrome, where scroll methods return promises.
+  await page.addInitScript(() => {
+    const orig = window.scrollTo.bind(window);
+    (window as unknown as { scrollTo: (...a: unknown[]) => Promise<void> }).scrollTo = (...a: unknown[]) => {
+      (orig as (...x: unknown[]) => void)(...a);
+      return Promise.resolve();
+    };
+  });
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto('/');
+  const nav = page.getByRole('navigation', { name: 'Bottom' });
+  for (const [tab, heading] of [['Diagnostic', 'Diagnostic test'], ['Flashcards', 'Flashcards'], ['Home', 'APUSH Final Review'], ['Diagnostic', 'Diagnostic test']] as const) {
+    await nav.getByRole('link', { name: tab }).click();
+    await expect(page.getByRole('heading', { level: 1, name: heading })).toBeVisible();
+  }
+  await expect(page.getByText('Something went wrong')).toHaveCount(0);
+  expect(errors).toEqual([]);
+});

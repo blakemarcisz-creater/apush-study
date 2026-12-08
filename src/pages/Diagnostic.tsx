@@ -41,7 +41,9 @@ export default function Diagnostic() {
 
   // Re-read the URL when it changes (e.g. "Retry missed questions" link).
   const spKey = sp.toString();
-  useEffect(() => setPhase(initialPhase(new URLSearchParams(spKey))), [spKey]);
+  useEffect(() => {
+    setPhase(initialPhase(new URLSearchParams(spKey)));
+  }, [spKey]);
 
   const limit = Number(sp.get('n')) || 0; // optional cap, e.g. ?n=5 for a very short test
   const preview = useMemo(() => {

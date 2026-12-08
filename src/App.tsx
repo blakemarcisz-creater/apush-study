@@ -27,7 +27,11 @@ export default function App() {
   const location = useLocation();
   const [dark, setDark] = useDarkMode();
   const [muted, setMutedState] = useState(isMuted());
-  useEffect(() => window.scrollTo(0, 0), [location.pathname]);
+  // Braces matter: newer Chrome returns a Promise from scrollTo, and React would treat
+  // a returned value as a cleanup function and crash ("n is not a function").
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [location.pathname]);
 
   const toggleMute = () => {
     setMuted(!muted);
