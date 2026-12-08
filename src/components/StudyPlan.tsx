@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
 import type { Question } from '../lib/types';
 import { FLASHCARDS, videoLookup } from '../lib/content';
 import { breakdownByTheme, formatDuration, gradeFor, scoreQuiz, type AnswerSheet } from '../lib/scoring';
@@ -86,9 +85,8 @@ export function StudyPlan({ questions, answers, durationMs, onNewTest }: Props) 
                   </span>
                 </button>
               </h3>
-              <AnimatePresence initial={false}>
-                {isOpen && (
-                  <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="overflow-hidden">
+              {isOpen && (
+                  <div className="fade-in">
                     <div className="space-y-5 border-t border-slate-200 p-4 dark:border-slate-800">
                       <div>
                         <h4 className="font-bold">1. Watch</h4>
@@ -150,9 +148,8 @@ export function StudyPlan({ questions, answers, durationMs, onNewTest }: Props) 
                         </div>
                       )}
                     </div>
-                  </motion.div>
+                  </div>
                 )}
-              </AnimatePresence>
             </article>
           );
         })}

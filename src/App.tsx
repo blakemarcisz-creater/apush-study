@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { NavLink, Route, Routes, useLocation, Link } from 'react-router-dom';
-import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
+import { MotionConfig } from 'framer-motion';
+import { ErrorBoundary } from './components/ErrorBoundary';
 import Home from './pages/Home';
 import Diagnostic from './pages/Diagnostic';
 import Flashcards from './pages/Flashcards';
@@ -74,22 +75,16 @@ export default function App() {
       </header>
 
       <main id="main" className="mx-auto max-w-3xl px-4 pb-28 pt-4 sm:pb-10">
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={location.pathname}
-            initial={{ opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.18 }}
-          >
-            <Routes location={location}>
+        <ErrorBoundary key={location.pathname}>
+          <div className="fade-in">
+            <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/diagnostic" element={<Diagnostic />} />
               <Route path="/flashcards" element={<Flashcards />} />
               <Route path="*" element={<Home />} />
             </Routes>
-          </motion.div>
-        </AnimatePresence>
+          </div>
+        </ErrorBoundary>
       </main>
 
       <nav

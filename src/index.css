@@ -44,6 +44,16 @@ body {
   }
 }
 
+/* Entrance fade done in CSS (no JS animation loop needed). No fill-mode, so the
+   resting state is always fully visible even if animations never run. */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.fade-in {
+  animation: fade-up 0.2s ease-out;
+}
+
 /* 3D flip for flashcards */
 .flip-scene {
   perspective: 1200px;

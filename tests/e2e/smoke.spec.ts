@@ -66,3 +66,17 @@ test('home dashboard shows mastery and main buttons', async ({ page }) => {
   await expect(page.getByRole('link', { name: /Diagnostic test/ })).toBeVisible();
   await expect(page.getByRole('link', { name: /Flashcards/ }).first()).toBeVisible();
 });
+
+test('tapping the bottom tabs always shows the page (no blank screen)', async ({ page }) => {
+  await page.goto('/');
+  const nav = page.getByRole('navigation', { name: 'Bottom' });
+  for (const [tab, heading] of [
+    ['Diagnostic', 'Diagnostic test'],
+    ['Flashcards', 'Flashcards'],
+    ['Home', 'APUSH Final Review'],
+    ['Diagnostic', 'Diagnostic test'],
+  ] as const) {
+    await nav.getByRole('link', { name: tab }).click();
+    await expect(page.getByRole('heading', { level: 1, name: heading })).toBeVisible();
+  }
+});

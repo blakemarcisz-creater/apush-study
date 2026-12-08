@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
 import type { Question } from '../lib/types';
 import { QUESTIONS, QUESTION_BY_ID } from '../lib/content';
 import { buildDiagnostic, loadDiagnostic, PER_THEME, saveDiagnostic, SKIPPED, type DiagnosticLength } from '../lib/diagnostic';
@@ -184,14 +183,9 @@ function TestRunner({
         <ProgressBar percent={(answeredCount / questions.length) * 100} label="Test progress" />
       </div>
 
-      <AnimatePresence mode="wait">
-        <motion.section
+      <section
           key={q.id}
-          initial={{ opacity: 0, x: 24 }}
-          animate={{ opacity: 1, x: 0 }}
-          exit={{ opacity: 0, x: -24 }}
-          transition={{ duration: 0.18 }}
-          className="card"
+          className="card fade-in"
           aria-labelledby={`stem-${q.id}`}
           data-testid="question"
         >
@@ -236,8 +230,7 @@ function TestRunner({
               I don&apos;t know
             </button>
           </div>
-        </motion.section>
-      </AnimatePresence>
+        </section>
 
       <div className="flex gap-2">
         <button type="button" className="btn-ghost" onClick={() => go(index - 1)} disabled={index === 0} aria-label="Previous question">

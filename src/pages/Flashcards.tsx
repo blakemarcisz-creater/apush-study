@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { AnimatePresence, motion, type PanInfo } from 'framer-motion';
+import { motion, type PanInfo } from 'framer-motion';
 import type { Flashcard } from '../lib/types';
 import { FLASHCARDS, videoLookup } from '../lib/content';
 import { buildQueue, boxCounts, requeueIndex, review, type LeitnerStates } from '../lib/leitner';
@@ -176,20 +176,16 @@ export default function Flashcards() {
             <span className="muted">{box ? `Box ${box}` : 'New card'}</span>
           </div>
 
-          <AnimatePresence mode="wait">
             <motion.div
               key={`${card.id}-${pos}`}
               drag="x"
               dragConstraints={{ left: 0, right: 0 }}
               dragElastic={0.6}
+              dragSnapToOrigin
               onDragEnd={onDragEnd}
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.96 }}
-              transition={{ duration: 0.18 }}
-              className="flip-scene touch-pan-y"
+              className="flip-scene fade-in touch-pan-y"
             >
-              <motion.div
+              <div
                 role="button"
                 tabIndex={0}
                 aria-label={flipped ? 'Card back. Press to flip to the front.' : 'Card front. Press to flip and see the answer.'}
@@ -200,9 +196,7 @@ export default function Flashcards() {
                 onKeyDown={(e) => {
                   if (e.key === 'Enter') flip();
                 }}
-                animate={{ rotateY: flipped ? 180 : 0 }}
-                transition={{ duration: 0.4, ease: 'easeInOut' }}
-                style={{ transformStyle: 'preserve-3d' }}
+                style={{ transformStyle: 'preserve-3d', transform: `rotateY(${flipped ? 180 : 0}deg)`, transition: 'transform 0.4s ease-in-out' }}
                 className="relative min-h-[300px] cursor-pointer select-none rounded-2xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-400/60"
               >
                 <div className={`flip-face absolute inset-0 flex flex-col rounded-2xl border-2 bg-white p-5 shadow-md dark:bg-slate-900 ${u.color.ring}`} aria-hidden={flipped}>
@@ -227,9 +221,8 @@ export default function Flashcards() {
                     {flipped && <VideoButton topic={videoLookup.topicOrSearch(card.videoKey)} showTitle />}
                   </div>
                 </div>
-              </motion.div>
+              </div>
             </motion.div>
-          </AnimatePresence>
 
           <div className="mt-4 grid grid-cols-[1fr_auto_1fr] gap-2">
             <button type="button" onClick={() => rate(false)} className="btn border-2 border-red-700 bg-white !min-h-[56px] text-red-800 hover:bg-red-50 dark:border-red-400 dark:bg-slate-900 dark:text-red-300" data-testid="dont-know">
