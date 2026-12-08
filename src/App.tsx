@@ -6,6 +6,7 @@ import Diagnostic from './pages/Diagnostic';
 import Flashcards from './pages/Flashcards';
 import { CardsIcon, HomeIcon, MoonIcon, MuteIcon, SunIcon, TestIcon, VolumeIcon } from './components/Icons';
 import { saveJSON } from './lib/storage';
+import { scrollToTop } from './lib/scroll';
 import { isMuted, setMuted } from './lib/sound';
 
 const NAV = [
@@ -30,7 +31,7 @@ export default function App() {
   // Braces matter: newer Chrome returns a Promise from scrollTo, and React would treat
   // a returned value as a cleanup function and crash ("n is not a function").
   useEffect(() => {
-    window.scrollTo(0, 0);
+    scrollToTop();
   }, [location.pathname]);
 
   const toggleMute = () => {

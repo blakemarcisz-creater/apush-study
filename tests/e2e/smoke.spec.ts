@@ -127,3 +127,20 @@ test('works in browsers where scrollTo returns a Promise (Chrome 156+)', async (
   await expect(page.getByText('Something went wrong')).toHaveCount(0);
   expect(errors).toEqual([]);
 });
+
+test('no error box when scrolls are interrupted (rejected scroll promises)', async ({ page }) => {
+  await page.addInitScript(() => {
+    (window as unknown as { scrollTo: () => Promise<void> }).scrollTo = () => Promise.reject(new DOMException('Scroll aborted', 'AbortError'));
+  });
+  await page.goto('/');
+  const nav = page.getByRole('navigation', { name: 'Bottom' });
+  for (const tab of ['Diagnostic', 'Flashcards', 'Home']) {
+    await nav.getByRole('link', { name: tab }).click();
+    await page.waitForTimeout(300);
+  }
+  await page.getByRole('main').getByRole('link', { name: /Diagnostic test/ }).click();
+  await page.getByTestId('start-diagnostic').click();
+  await page.waitForTimeout(2000);
+  await expect(page.locator('#fatal-box')).toHaveCount(0);
+  await expect(page.getByText('Something went wrong')).toHaveCount(0);
+});

@@ -31,8 +31,17 @@
           [a, b].forEach(function (el) { el.style.cssText = 'margin-right:8px;padding:8px 12px;border-radius:8px;border:1px solid #4f46e5;background:#4f46e5;color:#fff;font-weight:600;cursor:pointer'; box.appendChild(el); });
           document.body.appendChild(box);
         };
-        window.addEventListener('error', function (e) { if (/ResizeObserver/.test(e.message || '')) return; window.__showFatal((e.error && e.error.message) || e.message || 'Unknown error'); });
-        window.addEventListener('unhandledrejection', function (e) { window.__showFatal('Promise error: ' + ((e.reason && e.reason.message) || e.reason)); });
+        // Only show the box if the app really failed to show anything. Harmless background
+        // errors (e.g. an interrupted scroll) are logged but don't interrupt studying.
+        function reportIfBlank(msg) {
+          console.error('[APUSH]', msg);
+          setTimeout(function () {
+            var root = document.getElementById('root');
+            if (!root || !root.children.length) window.__showFatal(msg);
+          }, 1500);
+        }
+        window.addEventListener('error', function (e) { reportIfBlank((e.error && e.error.message) || e.message || 'Unknown error'); });
+        window.addEventListener('unhandledrejection', function (e) { reportIfBlank('Promise error: ' + ((e.reason && e.reason.message) || e.reason)); });
       })();
       try {
         var t = localStorage.getItem('apush.theme');

@@ -5,6 +5,7 @@ import { QUESTIONS, QUESTION_BY_ID } from '../lib/content';
 import { buildDiagnostic, loadDiagnostic, PER_THEME, saveDiagnostic, SKIPPED, type DiagnosticLength } from '../lib/diagnostic';
 import { recordAnswers } from '../lib/progress';
 import { play } from '../lib/sound';
+import { scrollToTop } from '../lib/scroll';
 import { UNITS, unitInfo } from '../lib/themes';
 import type { AnswerSheet } from '../lib/scoring';
 import { ProgressBar } from '../components/ProgressBar';
@@ -61,7 +62,7 @@ export default function Diagnostic() {
     saveDiagnostic({ ids: p.questions.map((q) => q.id), answers: p.answers, durationMs, at: Date.now() });
     play('done');
     setPhase({ kind: 'results', questions: p.questions, answers: p.answers, durationMs });
-    window.scrollTo(0, 0);
+    scrollToTop();
   }, []);
 
   if (phase.kind === 'results') {

@@ -6,7 +6,7 @@ import App from './App';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import './index.css';
 
-registerSW({ immediate: true });
+registerSW({ immediate: true, onRegisterError: (e) => console.warn('[APUSH] offline mode unavailable', e) });
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
