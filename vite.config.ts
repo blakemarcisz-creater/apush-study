@@ -34,7 +34,7 @@ export default defineConfig({
       },
     }),
   ],
-  build: { chunkSizeWarningLimit: 1200 },
+  build: { chunkSizeWarningLimit: 1200, sourcemap: true },
   test: {
     include: ['tests/unit/**/*.test.ts'],
     environment: 'node',
