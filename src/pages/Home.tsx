@@ -153,6 +153,12 @@ export default function Home() {
           </a>
           . Your progress is saved only on this device.
         </p>
+        <p className="muted text-xs">
+          Version {__BUILD__} ·{' '}
+          <button type="button" className="underline" onClick={() => (window as unknown as { __clearCacheAndReload?: () => void }).__clearCacheAndReload?.()}>
+            Clear cache &amp; reload
+          </button>
+        </p>
         {confirmReset ? (
           <div className="flex flex-wrap items-center gap-2" role="alert">
             <span className="font-semibold">Erase all progress on this device?</span>

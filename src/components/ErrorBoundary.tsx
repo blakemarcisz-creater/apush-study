@@ -13,15 +13,26 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, State> {
     return { error };
   }
 
+  componentDidCatch(error: Error) {
+    console.error('[APUSH] page crashed:', error);
+  }
+
   render() {
     if (!this.state.error) return this.props.children;
     return (
       <div className="card space-y-3" role="alert">
         <h1 className="text-xl font-bold">Something went wrong on this page</h1>
-        <p className="muted text-sm">Error: {this.state.error.message}</p>
+        <p className="muted break-words font-mono text-sm">Error: {this.state.error.message}</p>
         <div className="flex flex-wrap gap-2">
           <button type="button" className="btn-primary" onClick={() => window.location.reload()}>
             Reload
+          </button>
+          <button
+            type="button"
+            className="btn-ghost"
+            onClick={() => (window as unknown as { __clearCacheAndReload?: () => void }).__clearCacheAndReload?.()}
+          >
+            Clear cache &amp; reload
           </button>
           <button
             type="button"

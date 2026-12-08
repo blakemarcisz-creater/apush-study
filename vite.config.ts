@@ -7,6 +7,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 // Netlify, Vercel, or a GitHub Pages sub-folder (the app uses HashRouter).
 export default defineConfig({
   base: './',
+  define: { __BUILD__: JSON.stringify(new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC') },
   plugins: [
     react(),
     VitePWA({
