@@ -80,3 +80,29 @@ test('tapping the bottom tabs always shows the page (no blank screen)', async ({
     await expect(page.getByRole('heading', { level: 1, name: heading })).toBeVisible();
   }
 });
+
+test('big home buttons open their pages without errors', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  for (const [name, heading] of [[/Diagnostic test/, 'Diagnostic test'], [/^Flashcards/, 'Flashcards']] as const) {
+    await page.goto('/');
+    await page.getByRole('main').getByRole('link', { name }).first().click();
+    await expect(page.getByRole('heading', { level: 1, name: heading })).toBeVisible();
+  }
+  await expect(page.getByText('Something went wrong')).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
+test('swiping a flashcard right marks it known', async ({ page }) => {
+  await page.goto('/#/flashcards');
+  const card = page.getByTestId('flashcard');
+  await expect(page.getByText(/^Card 1 of/)).toBeVisible();
+  const box = (await card.boundingBox())!;
+  const y = box.y + box.height / 2;
+  await page.mouse.move(box.x + box.width / 2, y);
+  await page.mouse.down();
+  for (let i = 1; i <= 10; i++) await page.mouse.move(box.x + box.width / 2 + i * 15, y);
+  await page.mouse.up();
+  await expect(page.getByText(/^Card 2 of/)).toBeVisible();
+  await expect(page.getByText('Box 2')).toHaveCount(0); // next card is new
+});

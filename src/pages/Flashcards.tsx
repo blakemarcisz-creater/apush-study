@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { motion, type PanInfo } from 'framer-motion';
 import type { Flashcard } from '../lib/types';
 import { FLASHCARDS, videoLookup } from '../lib/content';
 import { buildQueue, boxCounts, requeueIndex, review, type LeitnerStates } from '../lib/leitner';
@@ -109,9 +108,28 @@ export default function Flashcards() {
     return () => window.removeEventListener('keydown', onKey);
   }, [flip, rate]);
 
-  const onDragEnd = (_: unknown, info: PanInfo) => {
-    if (info.offset.x > SWIPE) rate(true);
-    else if (info.offset.x < -SWIPE) rate(false);
+  // Swipe handling with plain pointer events (no animation library).
+  const dragStart = useRef<number | null>(null);
+  const suppressClick = useRef(false);
+  const [dx, setDx] = useState(0);
+  const onPointerDown = (e: React.PointerEvent) => {
+    if ((e.target as HTMLElement).closest('a')) return; // let video links work normally
+    dragStart.current = e.clientX;
+    suppressClick.current = false;
+  };
+  const onPointerMove = (e: React.PointerEvent) => {
+    if (dragStart.current == null) return;
+    const d = e.clientX - dragStart.current;
+    if (Math.abs(d) > 8) suppressClick.current = true;
+    setDx(d);
+  };
+  const endDrag = () => {
+    if (dragStart.current == null) return;
+    const d = dx;
+    dragStart.current = null;
+    setDx(0);
+    if (d > SWIPE) rate(true);
+    else if (d < -SWIPE) rate(false);
   };
 
   const toggleUnit = (u: number) => setUnits((prev) => (prev.includes(u) ? prev.filter((x) => x !== u) : [...prev, u].sort()));
@@ -176,13 +194,14 @@ export default function Flashcards() {
             <span className="muted">{box ? `Box ${box}` : 'New card'}</span>
           </div>
 
-            <motion.div
+            <div
               key={`${card.id}-${pos}`}
-              drag="x"
-              dragConstraints={{ left: 0, right: 0 }}
-              dragElastic={0.6}
-              dragSnapToOrigin
-              onDragEnd={onDragEnd}
+              onPointerDown={onPointerDown}
+              onPointerMove={onPointerMove}
+              onPointerUp={endDrag}
+              onPointerCancel={endDrag}
+              onPointerLeave={endDrag}
+              style={{ transform: dx ? `translateX(${dx}px) rotate(${dx / 25}deg)` : undefined, transition: dx ? 'none' : 'transform 0.2s ease-out' }}
               className="flip-scene fade-in touch-pan-y"
             >
               <div
@@ -192,7 +211,13 @@ export default function Flashcards() {
                 aria-pressed={flipped}
                 data-testid="flashcard"
                 ref={cardRef}
-                onClick={flip}
+                onClick={() => {
+                  if (suppressClick.current) {
+                    suppressClick.current = false;
+                    return;
+                  }
+                  flip();
+                }}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter') flip();
                 }}
@@ -222,7 +247,7 @@ export default function Flashcards() {
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
 
           <div className="mt-4 grid grid-cols-[1fr_auto_1fr] gap-2">
             <button type="button" onClick={() => rate(false)} className="btn border-2 border-red-700 bg-white !min-h-[56px] text-red-800 hover:bg-red-50 dark:border-red-400 dark:bg-slate-900 dark:text-red-300" data-testid="dont-know">

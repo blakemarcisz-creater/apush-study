@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { NavLink, Route, Routes, useLocation, Link } from 'react-router-dom';
-import { MotionConfig } from 'framer-motion';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import Home from './pages/Home';
 import Diagnostic from './pages/Diagnostic';
@@ -36,7 +35,7 @@ export default function App() {
   };
 
   return (
-    <MotionConfig reducedMotion="user">
+    <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:p-2 focus:text-black">
         Skip to content
       </a>
@@ -110,6 +109,6 @@ export default function App() {
           ))}
         </div>
       </nav>
-    </MotionConfig>
+    </>
   );
 }

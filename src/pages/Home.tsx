@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import { FLASHCARDS, QUESTIONS, QUESTION_BY_ID, VIDEOS, videoLookup } from '../lib/content';
 import { computeMastery, loadAnswers, loadLeitner, loadStreak, weakestThemes } from '../lib/progress';
 import { loadDiagnostic, buildStudyPlan } from '../lib/diagnostic';
@@ -59,24 +58,24 @@ export default function Home() {
       </section>
 
       <section className="grid gap-3 sm:grid-cols-2">
-        <motion.div whileTap={{ scale: 0.98 }}>
-          <Link to="/diagnostic" className="flex min-h-[96px] items-center gap-4 rounded-2xl bg-indigo-600 p-5 text-white shadow-lg shadow-indigo-600/20 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-400/60">
+        <div>
+          <Link to="/diagnostic" className="flex transition-transform active:scale-[0.98] min-h-[96px] items-center gap-4 rounded-2xl bg-indigo-600 p-5 text-white shadow-lg shadow-indigo-600/20 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-400/60">
             <TestIcon width={36} height={36} />
             <div>
               <div className="text-xl font-extrabold">Diagnostic test</div>
               <div className="text-sm text-indigo-100">Find your weak spots, then get a study plan</div>
             </div>
           </Link>
-        </motion.div>
-        <motion.div whileTap={{ scale: 0.98 }}>
-          <Link to="/flashcards" className="flex min-h-[96px] items-center gap-4 rounded-2xl bg-slate-900 p-5 text-white shadow-lg focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-400/60 dark:bg-slate-100 dark:text-slate-900">
+        </div>
+        <div>
+          <Link to="/flashcards" className="flex transition-transform active:scale-[0.98] min-h-[96px] items-center gap-4 rounded-2xl bg-slate-900 p-5 text-white shadow-lg focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-400/60 dark:bg-slate-100 dark:text-slate-900">
             <CardsIcon width={36} height={36} />
             <div>
               <div className="text-xl font-extrabold">Flashcards</div>
               <div className="text-sm opacity-80">{FLASHCARDS.length} cards with spaced repetition</div>
             </div>
           </Link>
-        </motion.div>
+        </div>
       </section>
 
       <section className="card" aria-labelledby="weak-h">
