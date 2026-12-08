@@ -1,0 +1,697 @@
+{
+  "channel": {
+    "title": "Heimler's History",
+    "url": "https://www.youtube.com/@heimlershistory"
+  },
+  "playlists": [
+    {
+      "unit": 1,
+      "title": "Heimler's History — APUSH Period 1",
+      "heimlerTopics": "1.2–1.6",
+      "url": "https://youtube.com/playlist?list=PLEHRHjICEfDUkwlhx0SFi4-dgPI82_Wn3"
+    },
+    {
+      "unit": 2,
+      "title": "Heimler's History — APUSH Period 2",
+      "heimlerTopics": "2.2–2.7 + 3.2 (French and Indian War)",
+      "url": "https://youtube.com/playlist?list=PLEHRHjICEfDV5niFEbLmBnMkJ6r90Z9JS"
+    },
+    {
+      "unit": 3,
+      "title": "Heimler's History — APUSH Period 3",
+      "heimlerTopics": "3.3–3.11, then 4.2–4.4",
+      "url": "https://youtube.com/playlist?list=PLEHRHjICEfDV2MWqLB3pCm1vly8V3QV8x"
+    },
+    {
+      "unit": 4,
+      "title": "Heimler's History — APUSH Period 4",
+      "heimlerTopics": "4.5–4.8, 4.12–4.13",
+      "url": "https://youtube.com/playlist?list=PLEHRHjICEfDXSqIKXbu6FJOfh3Wpqjf4S"
+    },
+    {
+      "unit": 5,
+      "title": "Heimler's History — APUSH Period 5",
+      "heimlerTopics": "4.10–4.11 (reform), 5.2–5.11",
+      "url": "https://youtube.com/playlist?list=PLEHRHjICEfDUUtmhaZpPb-ND-fqr3t-SI"
+    }
+  ],
+  "topics": [
+    {
+      "key": "theme-colonial",
+      "title": "Comparing Spanish, French, Dutch, and English Colonies",
+      "heimler": "2.2 European Colonization",
+      "unit": 2,
+      "theme": "Colonial Period",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+european+colonization+apush"
+    },
+    {
+      "key": "theme-religions",
+      "title": "Puritans and Quakers",
+      "heimler": "2.3 The Regions of British Colonies",
+      "unit": 2,
+      "theme": "Religions",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+puritans+quakers+apush"
+    },
+    {
+      "key": "theme-revolutionary",
+      "title": "Declaration, Articles, and Constitution",
+      "heimler": "3.9 The Constitution",
+      "unit": 3,
+      "theme": "Revolutionary Period",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+declaration+articles+of+confederation+constitution+apush"
+    },
+    {
+      "key": "theme-debate",
+      "title": "Hamilton vs. Jefferson",
+      "heimler": "3.10 Shaping a New Republic",
+      "unit": 3,
+      "theme": "Debate",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+hamilton+vs+jefferson"
+    },
+    {
+      "key": "theme-territorial",
+      "title": "Territorial Expansion 1783–1853",
+      "heimler": "5.2 Manifest Destiny",
+      "unit": 5,
+      "theme": "Territorial Expansion",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+territorial+expansion+apush"
+    },
+    {
+      "key": "theme-foreign",
+      "title": "Early U.S. Foreign Policy",
+      "heimler": "4.4 America on the World Stage",
+      "unit": 3,
+      "theme": "Foreign Affairs",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+early+american+foreign+policy+apush"
+    },
+    {
+      "key": "theme-native",
+      "title": "Native Americans 1491–1877",
+      "heimler": null,
+      "unit": 1,
+      "theme": "Native American Timeline",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+native+americans+apush+review"
+    },
+    {
+      "key": "theme-court",
+      "title": "The Marshall Court and the Taney Court",
+      "heimler": null,
+      "unit": 4,
+      "theme": "Supreme Court",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+supreme+court+cases+apush"
+    },
+    {
+      "key": "theme-african",
+      "title": "African Americans from 1619 to Reconstruction",
+      "heimler": null,
+      "unit": 5,
+      "theme": "African American Timeline",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+african+american+history+apush+review"
+    },
+    {
+      "key": "theme-nullification",
+      "title": "Nullification and States' Rights",
+      "heimler": null,
+      "unit": 4,
+      "theme": "Nullification / States' Rights vs Nationalism",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+nullification+states+rights+apush"
+    },
+    {
+      "key": "theme-parties",
+      "title": "Political Parties from the Federalists to the Republicans",
+      "heimler": "4.2 The Rise of Political Parties and the Era of Jefferson",
+      "unit": 3,
+      "theme": "Political Parties",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+political+parties+apush+review"
+    },
+    {
+      "key": "theme-presidents",
+      "title": "Presidents from Washington to Grant",
+      "heimler": null,
+      "unit": 4,
+      "theme": "Presidents",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+apush+presidents+review"
+    },
+    {
+      "key": "theme-wars",
+      "title": "Wars from 1754 to 1865",
+      "heimler": null,
+      "unit": 3,
+      "theme": "Wars",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+apush+wars+review"
+    },
+    {
+      "key": "theme-reforms",
+      "title": "Great Awakenings and Reform Movements",
+      "heimler": "4.11 An Age of Reform",
+      "unit": 5,
+      "theme": "Reforms",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+great+awakening+reform+apush"
+    },
+    {
+      "key": "theme-rebellions",
+      "title": "Bacon's, Shays', and Whiskey Rebellions",
+      "heimler": null,
+      "unit": 3,
+      "theme": "Rebellions",
+      "kind": "theme",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+bacons+shays+whiskey+rebellion"
+    },
+    {
+      "key": "native-societies",
+      "title": "Native American Societies Before European Contact",
+      "heimler": "1.2 Native American Societies Before European Contact",
+      "unit": 1,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+native+american+societies+before+european+contact"
+    },
+    {
+      "key": "exploration",
+      "title": "European Exploration in the Americas",
+      "heimler": "1.3 European Exploration in the Americas",
+      "unit": 1,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+european+exploration+in+the+americas"
+    },
+    {
+      "key": "columbian-exchange",
+      "title": "Columbian Exchange, Spanish Exploration, and Conquest",
+      "heimler": "1.4 Columbian Exchange, Spanish Exploration, and Conquest",
+      "unit": 1,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+columbian+exchange+spanish+exploration+conquest"
+    },
+    {
+      "key": "spanish-labor",
+      "title": "Labor, Slavery, and Caste in the Spanish Colonial System",
+      "heimler": "1.5 Labor, Slavery, and Caste in the Spanish Colonial System",
+      "unit": 1,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+labor+slavery+caste+spanish+colonial+system"
+    },
+    {
+      "key": "cultural-interactions",
+      "title": "Cultural Interactions Between Europeans, Native Americans, and Africans",
+      "heimler": "1.6 Cultural Interactions Between Europeans, Native Americans, and Africans",
+      "unit": 1,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+cultural+interactions+europeans+native+americans+africans"
+    },
+    {
+      "key": "european-colonization",
+      "title": "European Colonization",
+      "heimler": "2.2 European Colonization",
+      "unit": 2,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+european+colonization+apush"
+    },
+    {
+      "key": "colonial-regions",
+      "title": "The Regions of British Colonies",
+      "heimler": "2.3 The Regions of British Colonies",
+      "unit": 2,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+regions+of+british+colonies"
+    },
+    {
+      "key": "transatlantic-trade",
+      "title": "Transatlantic Trade",
+      "heimler": "2.4 Transatlantic Trade",
+      "unit": 2,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+transatlantic+trade+apush"
+    },
+    {
+      "key": "indian-relations",
+      "title": "Interactions Between American Indians and Europeans",
+      "heimler": "2.5 Interactions Between American Indians and Europeans",
+      "unit": 2,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+interactions+between+american+indians+and+europeans"
+    },
+    {
+      "key": "colonial-slavery",
+      "title": "Slavery in the British Colonies",
+      "heimler": "2.6 Slavery in the British Colonies",
+      "unit": 2,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+slavery+in+the+british+colonies"
+    },
+    {
+      "key": "colonial-society",
+      "title": "Colonial Society and Culture",
+      "heimler": "2.7 Colonial Society and Culture",
+      "unit": 2,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+colonial+society+and+culture+apush"
+    },
+    {
+      "key": "french-indian-war",
+      "title": "The Seven Years' War (French and Indian War)",
+      "heimler": "3.2 The Seven Years' War (French and Indian War)",
+      "unit": 2,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+seven+years+war+french+and+indian+war"
+    },
+    {
+      "key": "bacons-rebellion",
+      "title": "Bacon's Rebellion",
+      "heimler": null,
+      "unit": 2,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+bacons+rebellion"
+    },
+    {
+      "key": "taxation",
+      "title": "Taxation Without Representation",
+      "heimler": "3.3 Taxation Without Representation",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+taxation+without+representation+apush"
+    },
+    {
+      "key": "philosophical-foundations",
+      "title": "Philosophical Foundations of the American Revolution",
+      "heimler": "3.4 Philosophical Foundations of the American Revolution",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+philosophical+foundations+of+the+american+revolution"
+    },
+    {
+      "key": "american-revolution",
+      "title": "The American Revolution",
+      "heimler": "3.5 The American Revolution",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+american+revolution+apush"
+    },
+    {
+      "key": "revolutionary-ideals",
+      "title": "The Influence of Revolutionary Ideals",
+      "heimler": "3.6 The Influence of Revolutionary Ideals",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+influence+of+revolutionary+ideals"
+    },
+    {
+      "key": "articles",
+      "title": "The Articles of Confederation",
+      "heimler": "3.7 The Articles of Confederation",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+articles+of+confederation+apush"
+    },
+    {
+      "key": "constitutional-convention",
+      "title": "The Constitutional Convention and Debates over Ratification",
+      "heimler": "3.8 The Constitutional Convention and Debates over Ratification",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+constitutional+convention+ratification+debates"
+    },
+    {
+      "key": "constitution",
+      "title": "The Constitution",
+      "heimler": "3.9 The Constitution",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+the+constitution+apush"
+    },
+    {
+      "key": "new-republic",
+      "title": "Shaping a New Republic",
+      "heimler": "3.10 Shaping a New Republic",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+shaping+a+new+republic"
+    },
+    {
+      "key": "american-identity",
+      "title": "Developing an American Identity",
+      "heimler": "3.11 Developing an American Identity",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+developing+an+american+identity"
+    },
+    {
+      "key": "early-republic-movement",
+      "title": "Movement in the Early Republic",
+      "heimler": "3.12 Movement in the Early Republic",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+movement+in+the+early+republic"
+    },
+    {
+      "key": "jefferson-era",
+      "title": "The Rise of Political Parties and the Era of Jefferson",
+      "heimler": "4.2 The Rise of Political Parties and the Era of Jefferson",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+rise+of+political+parties+era+of+jefferson"
+    },
+    {
+      "key": "regional-interests",
+      "title": "Politics and Regional Interests",
+      "heimler": "4.3 Politics and Regional Interests",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+politics+and+regional+interests"
+    },
+    {
+      "key": "world-stage",
+      "title": "America on the World Stage",
+      "heimler": "4.4 America on the World Stage",
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+america+on+the+world+stage"
+    },
+    {
+      "key": "shays-rebellion",
+      "title": "Shays' Rebellion",
+      "heimler": null,
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+shays+rebellion"
+    },
+    {
+      "key": "whiskey-rebellion",
+      "title": "The Whiskey Rebellion",
+      "heimler": null,
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+whiskey+rebellion"
+    },
+    {
+      "key": "jay-treaty",
+      "title": "The Jay Treaty and Pinckney Treaty",
+      "heimler": null,
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+jay+treaty+pinckney+treaty"
+    },
+    {
+      "key": "war-of-1812",
+      "title": "The War of 1812",
+      "heimler": null,
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+war+of+1812"
+    },
+    {
+      "key": "louisiana-purchase",
+      "title": "The Louisiana Purchase",
+      "heimler": null,
+      "unit": 3,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+louisiana+purchase"
+    },
+    {
+      "key": "market-industrialization",
+      "title": "Market Revolution: Industrialization",
+      "heimler": "4.5 Market Revolution: Industrialization",
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+market+revolution+industrialization"
+    },
+    {
+      "key": "market-society",
+      "title": "Market Revolution: Society and Culture",
+      "heimler": "4.6 Market Revolution: Society and Culture",
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+market+revolution+society+and+culture"
+    },
+    {
+      "key": "expanding-democracy",
+      "title": "Expanding Democracy",
+      "heimler": "4.7 Expanding Democracy",
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+expanding+democracy+apush"
+    },
+    {
+      "key": "jackson-federal-power",
+      "title": "Jackson and Federal Power",
+      "heimler": "4.8 Jackson and Federal Power",
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+jackson+and+federal+power"
+    },
+    {
+      "key": "american-culture",
+      "title": "The Development of an American Culture",
+      "heimler": "4.9 The Development of an American Culture",
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+development+of+an+american+culture"
+    },
+    {
+      "key": "african-americans-early-republic",
+      "title": "African Americans in the Early Republic",
+      "heimler": "4.12 African Americans in the Early Republic",
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+african+americans+in+the+early+republic"
+    },
+    {
+      "key": "southern-society",
+      "title": "The Society of the South in the Early Republic",
+      "heimler": "4.13 The Society of the South in the Early Republic",
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+society+of+the+south+in+the+early+republic"
+    },
+    {
+      "key": "marshall-court",
+      "title": "The Marshall Court",
+      "heimler": null,
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+marshall+court+supreme+court+cases"
+    },
+    {
+      "key": "indian-removal",
+      "title": "Indian Removal and the Trail of Tears",
+      "heimler": null,
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+indian+removal+act+trail+of+tears"
+    },
+    {
+      "key": "nullification-crisis",
+      "title": "The Nullification Crisis",
+      "heimler": null,
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+nullification+crisis"
+    },
+    {
+      "key": "monroe-doctrine",
+      "title": "The Monroe Doctrine",
+      "heimler": null,
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+monroe+doctrine"
+    },
+    {
+      "key": "missouri-compromise",
+      "title": "The Missouri Compromise",
+      "heimler": null,
+      "unit": 4,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+missouri+compromise"
+    },
+    {
+      "key": "second-great-awakening",
+      "title": "The Second Great Awakening",
+      "heimler": "4.10 The Second Great Awakening",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+second+great+awakening"
+    },
+    {
+      "key": "age-of-reform",
+      "title": "An Age of Reform",
+      "heimler": "4.11 An Age of Reform",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+an+age+of+reform+apush"
+    },
+    {
+      "key": "manifest-destiny",
+      "title": "Manifest Destiny",
+      "heimler": "5.2 Manifest Destiny",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+manifest+destiny"
+    },
+    {
+      "key": "mexican-american-war",
+      "title": "The Mexican-American War",
+      "heimler": "5.3 The Mexican-American War",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+mexican+american+war"
+    },
+    {
+      "key": "compromise-1850",
+      "title": "The Compromise of 1850",
+      "heimler": "5.4 The Compromise of 1850",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+compromise+of+1850"
+    },
+    {
+      "key": "sectional-differences",
+      "title": "Sectional Conflict: Regional Differences",
+      "heimler": "5.5 Sectional Conflict: Regional Differences",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+sectional+conflict+regional+differences"
+    },
+    {
+      "key": "failure-of-compromise",
+      "title": "Failure of Compromise",
+      "heimler": "5.6 Failure of Compromise",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+failure+of+compromise+apush"
+    },
+    {
+      "key": "election-1860",
+      "title": "Election of 1860 and Secession",
+      "heimler": "5.7 Election of 1860 and Secession",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+election+of+1860+and+secession"
+    },
+    {
+      "key": "civil-war-military",
+      "title": "Military Conflict in the Civil War",
+      "heimler": "5.8 Military Conflict in the Civil War",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+military+conflict+in+the+civil+war"
+    },
+    {
+      "key": "civil-war-policies",
+      "title": "Government Policies During the Civil War",
+      "heimler": "5.9 Government Policies During the Civil War",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+government+policies+during+the+civil+war"
+    },
+    {
+      "key": "reconstruction",
+      "title": "Reconstruction",
+      "heimler": "5.10 Reconstruction",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+reconstruction+apush"
+    },
+    {
+      "key": "failure-reconstruction",
+      "title": "Failure of Reconstruction",
+      "heimler": "5.11 Failure of Reconstruction",
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+failure+of+reconstruction"
+    },
+    {
+      "key": "taney-court",
+      "title": "The Taney Court and Dred Scott",
+      "heimler": null,
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+dred+scott+decision+taney"
+    },
+    {
+      "key": "lincoln-douglas",
+      "title": "The Lincoln-Douglas Debates",
+      "heimler": null,
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+lincoln+douglas+debates"
+    },
+    {
+      "key": "john-brown",
+      "title": "John Brown's Raid on Harpers Ferry",
+      "heimler": null,
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+john+brown+harpers+ferry"
+    },
+    {
+      "key": "plessy-jim-crow",
+      "title": "Plessy v. Ferguson and Jim Crow",
+      "heimler": null,
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+plessy+v+ferguson+jim+crow"
+    },
+    {
+      "key": "washington-dubois",
+      "title": "Booker T. Washington and W.E.B. Du Bois",
+      "heimler": null,
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+booker+t+washington+du+bois"
+    },
+    {
+      "key": "west-1870s",
+      "title": "Native Americans and the West after 1865",
+      "heimler": null,
+      "unit": 5,
+      "kind": "topic",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+native+americans+american+west+1865"
+    }
+  ],
+  "themes": {
+    "Colonial Period": "theme-colonial",
+    "Religions": "theme-religions",
+    "Revolutionary Period": "theme-revolutionary",
+    "Debate": "theme-debate",
+    "Territorial Expansion": "theme-territorial",
+    "Foreign Affairs": "theme-foreign",
+    "Native American Timeline": "theme-native",
+    "Supreme Court": "theme-court",
+    "African American Timeline": "theme-african",
+    "Nullification / States' Rights vs Nationalism": "theme-nullification",
+    "Political Parties": "theme-parties",
+    "Presidents": "theme-presidents",
+    "Wars": "theme-wars",
+    "Reforms": "theme-reforms",
+    "Rebellions": "theme-rebellions"
+  },
+  "essayHelp": [
+    {
+      "key": "essay-saq",
+      "title": "How to write an APUSH SAQ",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+apush+saq"
+    },
+    {
+      "key": "essay-leq",
+      "title": "How to write an APUSH LEQ",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+apush+leq"
+    },
+    {
+      "key": "essay-thesis",
+      "title": "Writing a thesis and complexity point",
+      "url": "https://www.youtube.com/results?search_query=heimler%27s+history+apush+leq+thesis+complexity"
+    }
+  ]
+}

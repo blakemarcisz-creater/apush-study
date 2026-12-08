@@ -1,0 +1,2699 @@
+[
+  {
+    "id": "f001",
+    "unit": 1,
+    "theme": "Native American Timeline",
+    "front": "Cahokia",
+    "back": "Largest Mississippian city north of Mexico (near present-day St. Louis), with huge earthen mounds and perhaps 10,000–20,000 people at its peak around 1050–1350. It shows that complex, urban Native societies existed long before Europeans arrived.",
+    "videoKey": "native-societies"
+  },
+  {
+    "id": "f002",
+    "unit": 1,
+    "theme": "Native American Timeline",
+    "front": "Ancestral Puebloans (Anasazi)",
+    "back": "Southwestern farming peoples who built multistory cliff dwellings and irrigation systems around 900–1300, at sites such as Chaco Canyon and Mesa Verde. They are the ancestors of the Pueblo peoples the Spanish encountered.",
+    "videoKey": "native-societies"
+  },
+  {
+    "id": "f003",
+    "unit": 1,
+    "theme": "Native American Timeline",
+    "front": "Spread of maize",
+    "back": "Cultivation of corn spread north from Mesoamerica into the Southwest and East over centuries before 1492. Food surpluses allowed settled villages, larger populations, and more complex societies.",
+    "videoKey": "native-societies"
+  },
+  {
+    "id": "f004",
+    "unit": 1,
+    "theme": "Native American Timeline",
+    "front": "Iroquois Confederacy (Haudenosaunee)",
+    "back": "League of Five Nations (Mohawk, Oneida, Onondaga, Cayuga, Seneca) in present-day New York, likely formed before European contact; the Tuscarora joined around 1722. A powerful diplomatic force that played British and French against each other into the 1700s.",
+    "videoKey": "native-societies"
+  },
+  {
+    "id": "f005",
+    "unit": 1,
+    "theme": "Native American Timeline",
+    "front": "Eastern Woodlands peoples",
+    "back": "Native societies east of the Mississippi that combined farming (maize, beans, squash) with hunting and fishing; women often farmed and men hunted. Their mixed economies and village life shaped their encounters with English settlers.",
+    "videoKey": "native-societies"
+  },
+  {
+    "id": "f006",
+    "unit": 1,
+    "theme": "Native American Timeline",
+    "front": "Great Plains and Great Basin peoples (pre-contact)",
+    "back": "Mostly mobile hunter-gatherers adapted to dry lands, following bison and other game on foot. Horses, which arrived with the Spanish, transformed Plains life after about 1700.",
+    "videoKey": "native-societies"
+  },
+  {
+    "id": "f007",
+    "unit": 1,
+    "theme": "Native American Timeline",
+    "front": "Pacific Northwest societies",
+    "back": "Native peoples such as the Chinook relied on abundant salmon and forest resources to build permanent villages and social hierarchies without extensive farming. This shows how environment shaped Native societies.",
+    "videoKey": "native-societies"
+  },
+  {
+    "id": "f008",
+    "unit": 1,
+    "theme": "Native American Timeline",
+    "front": "Pueblo Revolt",
+    "back": "1680 uprising led by Popé that drove the Spanish out of New Mexico for 12 years, in response to suppression of Native religion and forced labor. When Spain returned in 1692, it tolerated more Native religious practice.",
+    "videoKey": "cultural-interactions",
+    "year": 1680
+  },
+  {
+    "id": "f009",
+    "unit": 1,
+    "theme": "Native American Timeline",
+    "front": "Popé",
+    "back": "Tewa religious leader who organized the Pueblo Revolt of 1680 against Spanish rule in New Mexico. He symbolizes Native resistance to forced conversion.",
+    "videoKey": "cultural-interactions",
+    "year": 1680
+  },
+  {
+    "id": "f010",
+    "unit": 1,
+    "theme": "Native American Timeline",
+    "front": "Native population collapse",
+    "back": "After 1492, epidemics such as smallpox, to which Native peoples had no immunity, killed a large majority of the Native population in many regions within a century. It was the single biggest factor enabling European conquest.",
+    "videoKey": "columbian-exchange"
+  },
+  {
+    "id": "f011",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Christopher Columbus",
+    "back": "Genoese navigator sponsored by Ferdinand and Isabella of Spain who reached the Caribbean in 1492 while trying to reach Asia. His voyages began sustained contact between Europe and the Americas.",
+    "videoKey": "exploration",
+    "year": 1492
+  },
+  {
+    "id": "f012",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Reconquista",
+    "back": "Centuries-long Christian campaign to retake the Iberian Peninsula from Muslim rulers, completed with the fall of Granada in 1492. It gave Spain a crusading, conquest-minded culture it carried to the Americas.",
+    "videoKey": "exploration",
+    "year": 1492
+  },
+  {
+    "id": "f013",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Treaty of Tordesillas",
+    "back": "1494 treaty dividing newly claimed lands outside Europe between Spain (west of the line) and Portugal (east), which is why Brazil became Portuguese. Other European powers ignored it.",
+    "videoKey": "exploration",
+    "year": 1494
+  },
+  {
+    "id": "f014",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Prince Henry the Navigator",
+    "back": "Portuguese prince of the early 1400s who sponsored voyages down Africa’s Atlantic coast and advances in navigation. Portugal’s exploration paved the way for the Atlantic slave trade and later voyages.",
+    "videoKey": "exploration"
+  },
+  {
+    "id": "f015",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Columbian Exchange",
+    "back": "The transfer of plants, animals, people, and diseases between the Eastern and Western Hemispheres after 1492. Maize and potatoes fed Old World population growth; horses, cattle, and smallpox transformed the Americas.",
+    "videoKey": "columbian-exchange",
+    "year": 1492
+  },
+  {
+    "id": "f016",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Hernán Cortés",
+    "back": "Spanish conquistador who conquered the Aztec Empire (1519–1521) with Native allies like the Tlaxcalans, aided by a smallpox epidemic. The conquest gave Spain the wealth of Mexico.",
+    "videoKey": "columbian-exchange",
+    "year": 1521
+  },
+  {
+    "id": "f017",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Francisco Pizarro",
+    "back": "Spanish conquistador who conquered the Inca Empire in Peru starting in 1532, capturing the ruler Atahualpa. Andean silver soon flowed to Spain.",
+    "videoKey": "columbian-exchange",
+    "year": 1532
+  },
+  {
+    "id": "f018",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Potosí",
+    "back": "Massive silver mine in present-day Bolivia, opened in 1545, worked by forced Native labor. Its silver financed Spain’s empire and caused inflation (the “price revolution”) in Europe.",
+    "videoKey": "columbian-exchange",
+    "year": 1545
+  },
+  {
+    "id": "f019",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Encomienda system",
+    "back": "Spanish grant giving colonists the right to Native labor and tribute in exchange for “protection” and Christian instruction. It led to brutal exploitation and was limited by the New Laws of 1542.",
+    "videoKey": "spanish-labor",
+    "year": 1503
+  },
+  {
+    "id": "f020",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "New Laws of 1542",
+    "back": "Spanish laws that banned enslaving Native peoples and tried to phase out the encomienda, prompted by Las Casas. They were weakly enforced, and forced labor continued in other forms.",
+    "videoKey": "spanish-labor",
+    "year": 1542
+  },
+  {
+    "id": "f021",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Bartolomé de Las Casas",
+    "back": "Dominican friar and former encomendero who condemned Spanish cruelty in A Short Account of the Destruction of the Indies (1552) and debated Sepúlveda at Valladolid (1550–1551). His writings later fed the Black Legend.",
+    "videoKey": "spanish-labor",
+    "year": 1552
+  },
+  {
+    "id": "f022",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Valladolid debate",
+    "back": "1550–1551 debate in Spain in which Las Casas argued that Native peoples were fully human and rational, while Sepúlveda called them “natural slaves.” It shows Spain debating the morality of conquest.",
+    "videoKey": "spanish-labor",
+    "year": 1550
+  },
+  {
+    "id": "f023",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Casta system",
+    "back": "Spanish colonial hierarchy ranking people by ancestry: peninsulares (born in Spain), creoles, mestizos, mulattoes, then Native and African peoples. It reflected widespread intermarriage and racial ideas in Spanish America.",
+    "videoKey": "spanish-labor"
+  },
+  {
+    "id": "f024",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Mestizo",
+    "back": "In Spanish America, a person of mixed European and Native American ancestry. The large mestizo population reflected male-dominated Spanish migration.",
+    "videoKey": "spanish-labor"
+  },
+  {
+    "id": "f025",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Black Legend",
+    "back": "The English and Protestant portrayal of Spanish colonization as uniquely cruel and greedy. England used it to justify its own colonization as bringing liberty.",
+    "videoKey": "spanish-labor"
+  },
+  {
+    "id": "f026",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Requerimiento",
+    "back": "1513 Spanish document read aloud to Native peoples, demanding they accept the authority of the Crown and the Catholic Church or face war. A legal fig leaf for conquest.",
+    "videoKey": "cultural-interactions",
+    "year": 1513
+  },
+  {
+    "id": "f027",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "St. Augustine",
+    "back": "Founded by Spain in Florida in 1565, the oldest continuously inhabited European city in the present-day U.S. It guarded Spanish treasure fleets and Spain’s claim to Florida.",
+    "videoKey": "european-colonization",
+    "year": 1565
+  },
+  {
+    "id": "f028",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Juan de Oñate",
+    "back": "Spanish conquistador who colonized New Mexico in 1598 and brutally punished Acoma Pueblo in 1599. His violence contributed to later Pueblo resentment.",
+    "videoKey": "cultural-interactions",
+    "year": 1598
+  },
+  {
+    "id": "f029",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "New France",
+    "back": "France’s North American empire, starting with Quebec (1608). Thinly populated and based on the fur trade, it relied on alliances and intermarriage with Native peoples.",
+    "videoKey": "european-colonization",
+    "year": 1608
+  },
+  {
+    "id": "f030",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Samuel de Champlain",
+    "back": "French explorer who founded Quebec in 1608 and allied with the Hurons and Algonquians. His alliance made the Iroquois long-term enemies of France.",
+    "videoKey": "exploration",
+    "year": 1608
+  },
+  {
+    "id": "f031",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Coureurs de bois and métis",
+    "back": "Coureurs de bois were French fur traders who lived among Native peoples; their children with Native women were métis. They show the French pattern of accommodation with Native societies.",
+    "videoKey": "european-colonization"
+  },
+  {
+    "id": "f032",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "New Netherland",
+    "back": "Dutch colony founded by the Dutch West India Company, centered on New Amsterdam (1624–1625), focused on the fur trade and diverse in population. England seized it in 1664 and renamed it New York.",
+    "videoKey": "european-colonization",
+    "year": 1624
+  },
+  {
+    "id": "f033",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Roanoke",
+    "back": "England’s first attempt at a permanent colony (1587) on the Outer Banks; the colonists had vanished by 1590. Its failure showed the difficulty of colonization.",
+    "videoKey": "exploration",
+    "year": 1587
+  },
+  {
+    "id": "f034",
+    "unit": 1,
+    "theme": "Colonial Period",
+    "front": "Spanish Armada",
+    "back": "1588 Spanish invasion fleet defeated by England. Its defeat weakened Spain’s naval dominance and encouraged English colonization.",
+    "videoKey": "exploration",
+    "year": 1588
+  },
+  {
+    "id": "f035",
+    "unit": 1,
+    "theme": "Religions",
+    "front": "Protestant Reformation",
+    "back": "Religious movement begun by Martin Luther in 1517 that split Western Christianity. It shaped colonial rivalry between Catholic Spain and France and Protestant England and produced dissenters like the Puritans.",
+    "videoKey": "exploration",
+    "year": 1517
+  },
+  {
+    "id": "f036",
+    "unit": 1,
+    "theme": "Religions",
+    "front": "Spanish missions",
+    "back": "Catholic religious outposts in New Mexico, Florida, and later California, where friars sought to convert Native peoples and often relied on forced labor. Religious suppression in the missions helped spark the Pueblo Revolt.",
+    "videoKey": "cultural-interactions"
+  },
+  {
+    "id": "f037",
+    "unit": 1,
+    "theme": "Religions",
+    "front": "Jesuits in New France",
+    "back": "French Catholic missionaries who lived among Native peoples such as the Hurons, learned their languages, and adapted their preaching to Native cultures. Their approach contrasted with harsher Spanish missions.",
+    "videoKey": "cultural-interactions"
+  },
+  {
+    "id": "f038",
+    "unit": 1,
+    "theme": "Religions",
+    "front": "Religious syncretism",
+    "back": "The blending of different religious traditions, such as Native or African beliefs mixed with Catholicism in Spanish America. It shows that conversion produced new hybrid cultures.",
+    "videoKey": "cultural-interactions"
+  },
+  {
+    "id": "f039",
+    "unit": 1,
+    "theme": "Religions",
+    "front": "Henry VIII and the Church of England",
+    "back": "Henry VIII broke with the pope in the 1530s and created the Church of England. Dissatisfaction with the new church produced Puritans and Separatists who later settled New England.",
+    "videoKey": "european-colonization",
+    "year": 1534
+  },
+  {
+    "id": "f040",
+    "unit": 1,
+    "theme": "African American Timeline",
+    "front": "Atlantic slave trade (origins)",
+    "back": "Portuguese traders began buying enslaved Africans from West African rulers in the 1400s. As Native populations collapsed, Spain and Portugal imported enslaved Africans to the Americas, mainly for sugar and mining.",
+    "videoKey": "spanish-labor",
+    "year": 1441
+  },
+  {
+    "id": "f041",
+    "unit": 1,
+    "theme": "African American Timeline",
+    "front": "Atlantic island sugar plantations",
+    "back": "Portuguese plantations on Madeira and São Tomé in the 1400s used enslaved African labor to grow sugar. They became the model for plantation slavery in Brazil and the Caribbean.",
+    "videoKey": "exploration"
+  },
+  {
+    "id": "f042",
+    "unit": 1,
+    "theme": "African American Timeline",
+    "front": "Mulatto",
+    "back": "In the Spanish casta system, a person of mixed European and African ancestry. Africans and their descendants ranked near the bottom of the hierarchy.",
+    "videoKey": "spanish-labor"
+  },
+  {
+    "id": "f043",
+    "unit": 1,
+    "theme": "African American Timeline",
+    "front": "Sugar and slavery",
+    "back": "Sugar was the most labor-intensive and deadly plantation crop, and it drove most of the Atlantic slave trade in the 1500s and 1600s, especially to Brazil and the Caribbean.",
+    "videoKey": "spanish-labor"
+  },
+  {
+    "id": "f044",
+    "unit": 1,
+    "theme": "African American Timeline",
+    "front": "Africans in early Spanish America",
+    "back": "Africans came with conquistadors as soldiers and servants, but most arrived as enslaved laborers in mines and on plantations. By 1600 they were a major part of the population in parts of Spanish America.",
+    "videoKey": "cultural-interactions"
+  },
+  {
+    "id": "f045",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "Jamestown",
+    "back": "First permanent English colony in North America, founded in 1607 by the Virginia Company. It survived early disasters like the “starving time” and became profitable through tobacco.",
+    "videoKey": "european-colonization",
+    "year": 1607
+  },
+  {
+    "id": "f046",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "Joint-stock company",
+    "back": "Business organization in which investors pooled money and shared profits and risks, like the Virginia Company. It financed early English colonies without direct Crown funding.",
+    "videoKey": "european-colonization"
+  },
+  {
+    "id": "f047",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "John Rolfe and tobacco",
+    "back": "Rolfe introduced a marketable strain of tobacco to Virginia around 1612 and married Pocahontas in 1614. Tobacco saved the colony and created huge demand for land and labor.",
+    "videoKey": "colonial-regions",
+    "year": 1612
+  },
+  {
+    "id": "f048",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "Headright system",
+    "back": "Chesapeake policy granting about 50 acres for each person whose passage a colonist paid. It encouraged importing indentured servants and concentrated land among wealthy planters.",
+    "videoKey": "colonial-regions",
+    "year": 1618
+  },
+  {
+    "id": "f049",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "Indentured servitude",
+    "back": "Labor system in which people worked for a master for 4–7 years in exchange for passage to the colonies. It was the main labor source in the 1600s Chesapeake before slavery replaced it.",
+    "videoKey": "colonial-regions"
+  },
+  {
+    "id": "f050",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "House of Burgesses",
+    "back": "First elected representative assembly in the English colonies, created in Virginia in 1619. It set a precedent for colonial self-government.",
+    "videoKey": "colonial-regions",
+    "year": 1619
+  },
+  {
+    "id": "f051",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "Mercantilism",
+    "back": "Economic theory that colonies exist to enrich the mother country by supplying raw materials and buying its manufactured goods. It shaped British policies like the Navigation Acts.",
+    "videoKey": "transatlantic-trade"
+  },
+  {
+    "id": "f052",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "Navigation Acts",
+    "back": "Laws beginning in 1651 requiring colonial trade to use English or colonial ships and sending “enumerated” goods like tobacco to England. They aimed to keep colonial wealth in the empire.",
+    "videoKey": "transatlantic-trade",
+    "year": 1651
+  },
+  {
+    "id": "f053",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "Salutary neglect",
+    "back": "Britain’s loose enforcement of trade laws in the early 1700s, under Robert Walpole, which let colonies govern themselves. Its end after 1763 helped spark the Revolution.",
+    "videoKey": "transatlantic-trade"
+  },
+  {
+    "id": "f054",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "Restoration colonies",
+    "back": "Colonies founded after Charles II regained the throne in 1660: Carolina, New York, New Jersey, and Pennsylvania. They were proprietary colonies granted to the king’s supporters.",
+    "videoKey": "colonial-regions",
+    "year": 1663
+  },
+  {
+    "id": "f055",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "Dominion of New England",
+    "back": "1686 merger of the northern colonies under Governor Edmund Andros, eliminating their assemblies. It collapsed when colonists overthrew Andros after the Glorious Revolution of 1688–1689.",
+    "videoKey": "european-colonization",
+    "year": 1686
+  },
+  {
+    "id": "f056",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "John Peter Zenger trial",
+    "back": "1735 New York libel trial in which a printer was acquitted after criticizing the governor because what he printed was true. An early milestone for freedom of the press.",
+    "videoKey": "colonial-society",
+    "year": 1735
+  },
+  {
+    "id": "f057",
+    "unit": 2,
+    "theme": "Colonial Period",
+    "front": "Georgia",
+    "back": "Last of the thirteen colonies, founded in 1732 by James Oglethorpe as a buffer against Spanish Florida and a refuge for the poor. Slavery was banned until 1751.",
+    "videoKey": "european-colonization",
+    "year": 1732
+  },
+  {
+    "id": "f058",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Pilgrims and Plymouth",
+    "back": "Separatists who left the Church of England entirely and founded Plymouth in 1620. They signed the Mayflower Compact and allied with the Wampanoag under Massasoit.",
+    "videoKey": "colonial-regions",
+    "year": 1620
+  },
+  {
+    "id": "f059",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Mayflower Compact",
+    "back": "1620 agreement in which Plymouth settlers pledged to form a “civil Body Politick” and obey laws they made. An early example of self-government by consent.",
+    "videoKey": "colonial-regions",
+    "year": 1620
+  },
+  {
+    "id": "f060",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Puritans",
+    "back": "English Calvinists who wanted to purify the Church of England; they founded Massachusetts Bay in 1630. Their emphasis on community, education, and covenant shaped New England.",
+    "videoKey": "colonial-regions",
+    "year": 1630
+  },
+  {
+    "id": "f061",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "John Winthrop / “City upon a Hill”",
+    "back": "First governor of Massachusetts Bay, whose 1630 sermon said the colony would be “as a city upon a hill.” It expresses the Puritan mission to be a model Christian society.",
+    "videoKey": "colonial-regions",
+    "year": 1630
+  },
+  {
+    "id": "f062",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Great Migration (1630s)",
+    "back": "Movement of about 21,000 Puritans to New England in the 1630s, mostly in family groups. It created stable, homogeneous communities unlike the Chesapeake.",
+    "videoKey": "colonial-regions",
+    "year": 1630
+  },
+  {
+    "id": "f063",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Roger Williams",
+    "back": "Minister banished from Massachusetts in 1635 for advocating separation of church and state and fair treatment of Native peoples. He founded Providence, Rhode Island (1636), a haven of religious freedom.",
+    "videoKey": "colonial-regions",
+    "year": 1636
+  },
+  {
+    "id": "f064",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Anne Hutchinson",
+    "back": "Puritan woman banished in 1638 for antinomianism, claiming direct revelation and challenging ministers’ authority. Her case shows Puritan limits on dissent and on women’s roles.",
+    "videoKey": "colonial-regions",
+    "year": 1638
+  },
+  {
+    "id": "f065",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Half-Way Covenant",
+    "back": "1662 Puritan compromise allowing baptism, but not full membership, for children of baptized members who had not had a conversion experience. It reflected declining religious zeal.",
+    "videoKey": "colonial-society",
+    "year": 1662
+  },
+  {
+    "id": "f066",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Salem witch trials",
+    "back": "1692 trials in Massachusetts in which about 20 people were executed for witchcraft. They reflected social tensions, war anxieties, and conflict in a changing Puritan society.",
+    "videoKey": "colonial-society",
+    "year": 1692
+  },
+  {
+    "id": "f067",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Quakers (Society of Friends)",
+    "back": "Radical Protestants who believed every person has an “inner light,” rejected formal clergy, allowed women to preach, refused oaths, and were pacifists. They were persecuted in Massachusetts but founded Pennsylvania.",
+    "videoKey": "colonial-regions"
+  },
+  {
+    "id": "f068",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "William Penn / “Holy Experiment”",
+    "back": "Quaker founder of Pennsylvania (1681) who guaranteed religious toleration and bought land from the Lenape. Pennsylvania became diverse and prosperous.",
+    "videoKey": "colonial-regions",
+    "year": 1681
+  },
+  {
+    "id": "f069",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Maryland Toleration Act",
+    "back": "1649 law granting religious freedom to all Christians who accepted the Trinity, protecting Maryland’s Catholic minority. An early but limited step toward religious toleration.",
+    "videoKey": "colonial-regions",
+    "year": 1649
+  },
+  {
+    "id": "f070",
+    "unit": 2,
+    "theme": "Religions",
+    "front": "Germantown Protest",
+    "back": "1688 petition by Quakers in Germantown, Pennsylvania, one of the first written protests against slavery in the English colonies. Quakers later led early antislavery efforts.",
+    "videoKey": "colonial-slavery",
+    "year": 1688
+  },
+  {
+    "id": "f071",
+    "unit": 2,
+    "theme": "Native American Timeline",
+    "front": "Powhatan Confederacy",
+    "back": "Alliance of Algonquian peoples in Virginia led by Wahunsenacah (Powhatan). Relations with Jamestown moved between trade and war, including uprisings in 1622 and 1644 under Opechancanough.",
+    "videoKey": "indian-relations"
+  },
+  {
+    "id": "f072",
+    "unit": 2,
+    "theme": "Native American Timeline",
+    "front": "Pequot War",
+    "back": "1636–1637 war in which English colonists and Narragansett allies destroyed the Pequot, including the massacre at Mystic. It opened Connecticut to English settlement.",
+    "videoKey": "indian-relations",
+    "year": 1637
+  },
+  {
+    "id": "f073",
+    "unit": 2,
+    "theme": "Native American Timeline",
+    "front": "King Philip’s War",
+    "back": "1675–1676 war led by Metacom (King Philip) of the Wampanoag against New England colonists over land and English authority. One of the deadliest wars per capita in American history; it broke Native power in southern New England.",
+    "videoKey": "indian-relations",
+    "year": 1675
+  },
+  {
+    "id": "f074",
+    "unit": 2,
+    "theme": "Native American Timeline",
+    "front": "Covenant Chain",
+    "back": "Series of alliances from the 1670s between the Iroquois Confederacy and English colonies, especially New York. It made the Iroquois key British partners against France.",
+    "videoKey": "indian-relations",
+    "year": 1677
+  },
+  {
+    "id": "f075",
+    "unit": 2,
+    "theme": "Native American Timeline",
+    "front": "Walking Purchase",
+    "back": "1737 deceptive land deal in which Pennsylvania officials used runners to claim a huge tract of Lenape land. It ended the colony’s early good relations with Native peoples.",
+    "videoKey": "indian-relations",
+    "year": 1737
+  },
+  {
+    "id": "f076",
+    "unit": 2,
+    "theme": "Native American Timeline",
+    "front": "Pontiac’s Rebellion",
+    "back": "1763 uprising of Great Lakes Native peoples, led in part by the Ottawa leader Pontiac, against British forts after the French and Indian War. It led Britain to issue the Proclamation of 1763.",
+    "videoKey": "french-indian-war",
+    "year": 1763
+  },
+  {
+    "id": "f077",
+    "unit": 2,
+    "theme": "Native American Timeline",
+    "front": "Paxton Boys",
+    "back": "Pennsylvania frontiersmen who massacred peaceful Conestoga Indians in 1763 and marched on Philadelphia. They show frontier anger at colonial elites and violence toward Native peoples.",
+    "videoKey": "french-indian-war",
+    "year": 1763
+  },
+  {
+    "id": "f078",
+    "unit": 2,
+    "theme": "African American Timeline",
+    "front": "1619: “20 and odd Negroes”",
+    "back": "John Rolfe’s record of the first Africans brought to English Virginia, taken from a Portuguese slave ship. Their status was unclear at first; hereditary racial slavery developed in law over the following decades.",
+    "videoKey": "colonial-slavery",
+    "year": 1619
+  },
+  {
+    "id": "f079",
+    "unit": 2,
+    "theme": "African American Timeline",
+    "front": "Middle Passage",
+    "back": "The forced voyage of enslaved Africans across the Atlantic, the middle leg of the triangular trade, from the 1500s to the 1800s. Crowding and disease killed many captives.",
+    "videoKey": "colonial-slavery"
+  },
+  {
+    "id": "f080",
+    "unit": 2,
+    "theme": "African American Timeline",
+    "front": "Slave codes",
+    "back": "Colonial laws defining slavery as a hereditary, racial, lifelong status, such as Barbados (1661) and Virginia (1705). A 1662 Virginia law made a child’s status follow the mother’s.",
+    "videoKey": "colonial-slavery",
+    "year": 1662
+  },
+  {
+    "id": "f081",
+    "unit": 2,
+    "theme": "African American Timeline",
+    "front": "Stono Rebellion",
+    "back": "1739 uprising near Charleston, South Carolina, in which about 20 enslaved Africans grew to perhaps 100, killing whites as they marched toward freedom in Spanish Florida. It led to the harsh Negro Act of 1740.",
+    "videoKey": "colonial-slavery",
+    "year": 1739
+  },
+  {
+    "id": "f082",
+    "unit": 2,
+    "theme": "African American Timeline",
+    "front": "Fort Mose",
+    "back": "Settlement near St. Augustine, Spanish Florida, where Spain granted freedom to escaped slaves from the British colonies, established in 1738. It encouraged escapes such as the Stono Rebellion.",
+    "videoKey": "colonial-slavery",
+    "year": 1738
+  },
+  {
+    "id": "f083",
+    "unit": 2,
+    "theme": "African American Timeline",
+    "front": "Task system",
+    "back": "Labor system on South Carolina rice plantations in which enslaved people had daily tasks and some free time after finishing. It contrasted with the gang system on tobacco plantations.",
+    "videoKey": "colonial-slavery"
+  },
+  {
+    "id": "f084",
+    "unit": 2,
+    "theme": "African American Timeline",
+    "front": "Gullah",
+    "back": "Creole language and culture of enslaved Africans in the South Carolina and Georgia lowcountry. Black-majority communities allowed African traditions to survive.",
+    "videoKey": "colonial-slavery"
+  },
+  {
+    "id": "f085",
+    "unit": 2,
+    "theme": "African American Timeline",
+    "front": "Triangular trade",
+    "back": "Trade routes linking Europe, Africa, the Caribbean, and the colonies, in which rum, enslaved people, and molasses or sugar were exchanged. New England merchants profited from it.",
+    "videoKey": "transatlantic-trade"
+  },
+  {
+    "id": "f086",
+    "unit": 2,
+    "theme": "Rebellions",
+    "front": "Bacon’s Rebellion",
+    "back": "1676 uprising of landless and frontier Virginians led by Nathaniel Bacon against Governor William Berkeley, demanding war on Native peoples to gain land. Rebels burned Jamestown. It pushed planters toward African slavery.",
+    "videoKey": "bacons-rebellion",
+    "year": 1676
+  },
+  {
+    "id": "f087",
+    "unit": 2,
+    "theme": "Rebellions",
+    "front": "Nathaniel Bacon",
+    "back": "Wealthy newcomer to Virginia who led poor frontier settlers, servants, and some enslaved people against Governor Berkeley in 1676. He died of dysentery, and the rebellion collapsed.",
+    "videoKey": "bacons-rebellion",
+    "year": 1676
+  },
+  {
+    "id": "f088",
+    "unit": 2,
+    "theme": "Rebellions",
+    "front": "Governor William Berkeley",
+    "back": "Royal governor of Virginia who resisted frontier demands for war on Native peoples and was challenged by Bacon in 1676. His harsh reprisals led to his recall to England.",
+    "videoKey": "bacons-rebellion",
+    "year": 1676
+  },
+  {
+    "id": "f089",
+    "unit": 2,
+    "theme": "Rebellions",
+    "front": "Consequences of Bacon’s Rebellion",
+    "back": "After 1676, Virginia elites shifted from indentured servants to enslaved Africans and used race to unite poor and rich whites. It helped entrench racial slavery.",
+    "videoKey": "bacons-rebellion",
+    "year": 1676
+  },
+  {
+    "id": "f090",
+    "unit": 2,
+    "theme": "Rebellions",
+    "front": "Leisler’s Rebellion",
+    "back": "1689 uprising in New York in which Jacob Leisler seized power after the Glorious Revolution. Leisler was later executed. It was one of several colonial revolts against officials of James II.",
+    "videoKey": "european-colonization",
+    "year": 1689
+  },
+  {
+    "id": "f091",
+    "unit": 2,
+    "theme": "Wars",
+    "front": "French and Indian War",
+    "back": "1754–1763 war between Britain and France (with Native allies) for control of North America; part of the global Seven Years’ War. Britain won, but its debt led to the taxes that sparked the Revolution.",
+    "videoKey": "french-indian-war",
+    "year": 1754
+  },
+  {
+    "id": "f092",
+    "unit": 2,
+    "theme": "Wars",
+    "front": "Albany Plan of Union",
+    "back": "1754 proposal by Benjamin Franklin for a colonial council to manage defense and Native relations. Rejected by colonies and Crown, it foreshadowed later unity.",
+    "videoKey": "french-indian-war",
+    "year": 1754
+  },
+  {
+    "id": "f093",
+    "unit": 2,
+    "theme": "Wars",
+    "front": "Battle of Quebec",
+    "back": "1759 British victory under General James Wolfe over the French under Montcalm on the Plains of Abraham. It was the turning point of the French and Indian War.",
+    "videoKey": "french-indian-war",
+    "year": 1759
+  },
+  {
+    "id": "f094",
+    "unit": 2,
+    "theme": "Wars",
+    "front": "Treaty of Paris (1763)",
+    "back": "Treaty ending the French and Indian War: France ceded Canada and lands east of the Mississippi to Britain, and Spain ceded Florida to Britain. France was removed from mainland North America.",
+    "videoKey": "french-indian-war",
+    "year": 1763
+  },
+  {
+    "id": "f095",
+    "unit": 2,
+    "theme": "Wars",
+    "front": "Proclamation of 1763",
+    "back": "British order forbidding colonial settlement west of the Appalachian Mountains to avoid Native wars. Colonists resented it as blocking land they had fought for.",
+    "videoKey": "french-indian-war",
+    "year": 1763
+  },
+  {
+    "id": "f096",
+    "unit": 2,
+    "theme": "Reforms",
+    "front": "Great Awakening",
+    "back": "Religious revivals in the 1730s–1740s emphasizing emotional, personal conversion, led by Jonathan Edwards and George Whitefield. It split churches and encouraged challenges to authority.",
+    "videoKey": "colonial-society"
+  },
+  {
+    "id": "f097",
+    "unit": 2,
+    "theme": "Reforms",
+    "front": "Jonathan Edwards",
+    "back": "Massachusetts minister of the Great Awakening known for “Sinners in the Hands of an Angry God” (1741). He stressed human sinfulness and the need for conversion.",
+    "videoKey": "colonial-society",
+    "year": 1741
+  },
+  {
+    "id": "f098",
+    "unit": 2,
+    "theme": "Reforms",
+    "front": "George Whitefield",
+    "back": "English evangelist whose open-air preaching tours (1739–1740) drew huge crowds across the colonies. He gave colonists a shared intercolonial experience.",
+    "videoKey": "colonial-society",
+    "year": 1739
+  },
+  {
+    "id": "f099",
+    "unit": 2,
+    "theme": "Reforms",
+    "front": "Enlightenment",
+    "back": "18th-century intellectual movement emphasizing reason, science, and natural rights. Thinkers like John Locke shaped colonial leaders such as Franklin and Jefferson.",
+    "videoKey": "philosophical-foundations"
+  },
+  {
+    "id": "f100",
+    "unit": 2,
+    "theme": "Reforms",
+    "front": "John Locke",
+    "back": "English philosopher whose Two Treatises of Government (1690) argued that people have natural rights to life, liberty, and property and that government rests on consent. His ideas shaped the Declaration of Independence.",
+    "videoKey": "philosophical-foundations",
+    "year": 1690
+  },
+  {
+    "id": "f101",
+    "unit": 2,
+    "theme": "Reforms",
+    "front": "Benjamin Franklin",
+    "back": "Printer, scientist, and Enlightenment figure who embodied self-improvement; he proposed the Albany Plan (1754) and later helped secure the French alliance (1778).",
+    "videoKey": "colonial-society",
+    "year": 1754
+  },
+  {
+    "id": "f102",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Sugar Act",
+    "back": "1764 law lowering the duty on molasses but enforcing it strictly, with smugglers tried in vice-admiralty courts without juries. The first of Britain’s postwar revenue measures.",
+    "videoKey": "taxation",
+    "year": 1764
+  },
+  {
+    "id": "f103",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Stamp Act",
+    "back": "1765 direct tax on printed materials such as newspapers and legal documents. It united colonists in protest (Stamp Act Congress, Sons of Liberty, boycotts) and was repealed in 1766.",
+    "videoKey": "taxation",
+    "year": 1765
+  },
+  {
+    "id": "f104",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Declaratory Act",
+    "back": "1766 law, passed with the Stamp Act’s repeal, asserting Parliament’s power over the colonies “in all cases whatsoever.” It showed Britain would not give up its claimed authority.",
+    "videoKey": "taxation",
+    "year": 1766
+  },
+  {
+    "id": "f105",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Townshend Acts",
+    "back": "1767 duties on imported glass, paint, paper, lead, and tea. Colonists responded with nonimportation and homespun; all but the tea tax were repealed in 1770.",
+    "videoKey": "taxation",
+    "year": 1767
+  },
+  {
+    "id": "f106",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Boston Massacre",
+    "back": "1770 clash in which British soldiers killed five colonists, including Crispus Attucks. Patriots like Paul Revere used it as propaganda against British troops.",
+    "videoKey": "taxation",
+    "year": 1770
+  },
+  {
+    "id": "f107",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Boston Tea Party",
+    "back": "December 1773 protest against the Tea Act in which colonists dumped East India Company tea into Boston Harbor. Britain responded with the Coercive Acts.",
+    "videoKey": "taxation",
+    "year": 1773
+  },
+  {
+    "id": "f108",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Coercive (Intolerable) Acts",
+    "back": "1774 laws punishing Massachusetts, closing Boston Harbor and restricting town meetings. They united the colonies and led to the First Continental Congress.",
+    "videoKey": "taxation",
+    "year": 1774
+  },
+  {
+    "id": "f109",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Common Sense",
+    "back": "January 1776 pamphlet by Thomas Paine attacking monarchy and urging independence in plain language. It sold over 100,000 copies and shifted public opinion.",
+    "videoKey": "philosophical-foundations",
+    "year": 1776
+  },
+  {
+    "id": "f110",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Declaration of Independence",
+    "back": "Adopted July 4, 1776, drafted mainly by Thomas Jefferson. It used Locke’s natural-rights theory to justify independence and listed grievances against King George III.",
+    "videoKey": "philosophical-foundations",
+    "year": 1776
+  },
+  {
+    "id": "f111",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Articles of Confederation",
+    "back": "First U.S. constitution, drafted in 1777 and ratified in 1781. It created a weak one-house Congress with no power to tax or regulate commerce, and no executive or national courts.",
+    "videoKey": "articles",
+    "year": 1781
+  },
+  {
+    "id": "f112",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Northwest Ordinance",
+    "back": "1787 law organizing the territory north of the Ohio River, banning slavery there, and setting a process for new states to join as equals. The Articles’ greatest achievement.",
+    "videoKey": "articles",
+    "year": 1787
+  },
+  {
+    "id": "f113",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Great (Connecticut) Compromise",
+    "back": "1787 agreement creating a two-house Congress: House seats by population, equal Senate representation. It resolved the dispute between the Virginia and New Jersey Plans.",
+    "videoKey": "constitutional-convention",
+    "year": 1787
+  },
+  {
+    "id": "f114",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Federalists vs. Anti-Federalists",
+    "back": "1787–1788 ratification debate: Federalists (Madison, Hamilton, Jay) backed the Constitution, while Anti-Federalists (Patrick Henry, George Mason) feared central power. The result included the Bill of Rights.",
+    "videoKey": "constitutional-convention",
+    "year": 1788
+  },
+  {
+    "id": "f115",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "The Federalist Papers",
+    "back": "85 essays (1787–1788) by Hamilton, Madison, and Jay urging ratification. No. 10 argued a large republic controls factions; No. 51 defended checks and balances.",
+    "videoKey": "constitutional-convention",
+    "year": 1787
+  },
+  {
+    "id": "f116",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Bill of Rights",
+    "back": "First ten amendments, ratified in 1791 and guided through Congress by James Madison, protecting individual liberties. Promised to win ratification from Anti-Federalists.",
+    "videoKey": "constitution",
+    "year": 1791
+  },
+  {
+    "id": "f117",
+    "unit": 3,
+    "theme": "Revolutionary Period",
+    "front": "Republican motherhood",
+    "back": "Post-Revolution idea that women served the republic by raising virtuous citizens. It justified women’s education but kept them out of formal politics.",
+    "videoKey": "revolutionary-ideals"
+  },
+  {
+    "id": "f118",
+    "unit": 3,
+    "theme": "Debate",
+    "front": "Alexander Hamilton",
+    "back": "First secretary of the treasury (1789–1795), who created a financial program of assumption, a national bank, and tariffs. Leader of the Federalists and advocate of a strong central government.",
+    "videoKey": "new-republic",
+    "year": 1789
+  },
+  {
+    "id": "f119",
+    "unit": 3,
+    "theme": "Debate",
+    "front": "Report on Public Credit",
+    "back": "1790 Hamilton plan to fund the national debt at full value and assume state debts. It established national credit and tied wealthy creditors to the new government.",
+    "videoKey": "new-republic",
+    "year": 1790
+  },
+  {
+    "id": "f120",
+    "unit": 3,
+    "theme": "Debate",
+    "front": "Compromise of 1790",
+    "back": "Deal in which Jefferson and Madison accepted federal assumption of state debts in exchange for placing the national capital on the Potomac River.",
+    "videoKey": "new-republic",
+    "year": 1790
+  },
+  {
+    "id": "f121",
+    "unit": 3,
+    "theme": "Debate",
+    "front": "Bank of the United States (First)",
+    "back": "National bank chartered in 1791 for 20 years at Hamilton’s urging. Jefferson called it unconstitutional (strict construction); Hamilton cited implied powers (loose construction).",
+    "videoKey": "new-republic",
+    "year": 1791
+  },
+  {
+    "id": "f122",
+    "unit": 3,
+    "theme": "Debate",
+    "front": "Strict vs. loose construction",
+    "back": "Strict construction (Jefferson): the federal government has only powers explicitly listed. Loose construction (Hamilton): the necessary and proper clause implies additional powers.",
+    "videoKey": "new-republic",
+    "year": 1791
+  },
+  {
+    "id": "f123",
+    "unit": 3,
+    "theme": "Debate",
+    "front": "Report on Manufactures",
+    "back": "1791 Hamilton proposal for protective tariffs and subsidies to build American industry. Congress largely ignored it, but it foreshadowed the American System.",
+    "videoKey": "new-republic",
+    "year": 1791
+  },
+  {
+    "id": "f124",
+    "unit": 3,
+    "theme": "Debate",
+    "front": "Jefferson’s agrarian vision",
+    "back": "Jefferson believed independent yeoman farmers were the most virtuous citizens and the backbone of the republic, and he distrusted banks, cities, and concentrated power.",
+    "videoKey": "jefferson-era"
+  },
+  {
+    "id": "f125",
+    "unit": 3,
+    "theme": "Debate",
+    "front": "Excise tax on whiskey",
+    "back": "1791 federal tax on distilled spirits, part of Hamilton’s program to pay the debt. It burdened western farmers and sparked the Whiskey Rebellion.",
+    "videoKey": "whiskey-rebellion",
+    "year": 1791
+  },
+  {
+    "id": "f126",
+    "unit": 3,
+    "theme": "Foreign Affairs",
+    "front": "French Alliance (1778)",
+    "back": "Treaty of Alliance signed after the American victory at Saratoga. French money, troops, and naval power were crucial to American victory at Yorktown.",
+    "videoKey": "american-revolution",
+    "year": 1778
+  },
+  {
+    "id": "f127",
+    "unit": 3,
+    "theme": "Foreign Affairs",
+    "front": "Proclamation of Neutrality",
+    "back": "1793 declaration by Washington that the U.S. would stay out of the war between Britain and France. It set a precedent of avoiding European wars.",
+    "videoKey": "world-stage",
+    "year": 1793
+  },
+  {
+    "id": "f128",
+    "unit": 3,
+    "theme": "Foreign Affairs",
+    "front": "Citizen Genêt",
+    "back": "French envoy who in 1793 tried to recruit Americans to fight Britain and Spain, defying neutrality. Washington demanded his recall.",
+    "videoKey": "world-stage",
+    "year": 1793
+  },
+  {
+    "id": "f129",
+    "unit": 3,
+    "theme": "Foreign Affairs",
+    "front": "Jay Treaty",
+    "back": "Treaty with Britain (negotiated 1794, ratified 1795) in which Britain agreed to leave its forts in the Northwest but did not stop impressment. It avoided war but deepened partisan conflict.",
+    "videoKey": "jay-treaty",
+    "year": 1795
+  },
+  {
+    "id": "f130",
+    "unit": 3,
+    "theme": "Foreign Affairs",
+    "front": "Pinckney’s Treaty",
+    "back": "1795 treaty with Spain granting Americans free navigation of the Mississippi and the right of deposit at New Orleans, and setting Florida’s border at the 31st parallel.",
+    "videoKey": "jay-treaty",
+    "year": 1795
+  },
+  {
+    "id": "f131",
+    "unit": 3,
+    "theme": "Foreign Affairs",
+    "front": "Washington’s Farewell Address",
+    "back": "1796 address warning against permanent foreign alliances and the “spirit of party.” It guided U.S. foreign policy for over a century.",
+    "videoKey": "world-stage",
+    "year": 1796
+  },
+  {
+    "id": "f132",
+    "unit": 3,
+    "theme": "Foreign Affairs",
+    "front": "XYZ Affair",
+    "back": "1797–1798 incident in which French agents demanded a bribe from U.S. diplomats. Outrage led to the Quasi-War and the Alien and Sedition Acts.",
+    "videoKey": "world-stage",
+    "year": 1798
+  },
+  {
+    "id": "f133",
+    "unit": 3,
+    "theme": "Foreign Affairs",
+    "front": "Convention of 1800",
+    "back": "Agreement with Napoleon’s France ending the Quasi-War and the 1778 alliance. Adams’s peace effort split the Federalists.",
+    "videoKey": "world-stage",
+    "year": 1800
+  },
+  {
+    "id": "f134",
+    "unit": 3,
+    "theme": "Foreign Affairs",
+    "front": "Impressment",
+    "back": "British practice of forcing sailors, including Americans, into the Royal Navy. A key cause of the War of 1812.",
+    "videoKey": "war-of-1812"
+  },
+  {
+    "id": "f135",
+    "unit": 3,
+    "theme": "Foreign Affairs",
+    "front": "Embargo Act",
+    "back": "1807 law banning all U.S. exports, Jefferson’s response to British and French attacks on American shipping. It devastated the U.S. economy, especially New England, and was repealed in 1809.",
+    "videoKey": "war-of-1812",
+    "year": 1807
+  },
+  {
+    "id": "f136",
+    "unit": 3,
+    "theme": "Territorial Expansion",
+    "front": "Treaty of Paris (1783)",
+    "back": "Treaty ending the American Revolution. Britain recognized U.S. independence with borders at the Mississippi River in the west, Canada in the north, and Florida (returned to Spain) in the south.",
+    "videoKey": "american-revolution",
+    "year": 1783
+  },
+  {
+    "id": "f137",
+    "unit": 3,
+    "theme": "Territorial Expansion",
+    "front": "Land Ordinance of 1785",
+    "back": "Law dividing western lands into townships of 36 sections, with one section reserved for public schools. It established the grid system of land surveys.",
+    "videoKey": "articles",
+    "year": 1785
+  },
+  {
+    "id": "f138",
+    "unit": 3,
+    "theme": "Territorial Expansion",
+    "front": "Louisiana Purchase",
+    "back": "1803 purchase of about 828,000 square miles from France for $15 million, doubling the nation’s size. It raised constitutional questions for Jefferson but secured the Mississippi and New Orleans.",
+    "videoKey": "louisiana-purchase",
+    "year": 1803
+  },
+  {
+    "id": "f139",
+    "unit": 3,
+    "theme": "Territorial Expansion",
+    "front": "Lewis and Clark Expedition",
+    "back": "1804–1806 expedition exploring the Louisiana Purchase and Pacific Northwest, aided by Sacagawea. It strengthened U.S. claims to Oregon.",
+    "videoKey": "louisiana-purchase",
+    "year": 1804
+  },
+  {
+    "id": "f140",
+    "unit": 3,
+    "theme": "Native American Timeline",
+    "front": "“Noble savage” idea",
+    "back": "Late-1700s Enlightenment image of Native Americans as innocent people living in a pure state of nature. It romanticized Native peoples while policies continued taking their land.",
+    "videoKey": "revolutionary-ideals"
+  },
+  {
+    "id": "f141",
+    "unit": 3,
+    "theme": "Native American Timeline",
+    "front": "Battle of Fallen Timbers",
+    "back": "1794 victory of General Anthony Wayne over the Western Confederacy in Ohio. It led to the Treaty of Greenville (1795), ceding most of Ohio.",
+    "videoKey": "early-republic-movement",
+    "year": 1794
+  },
+  {
+    "id": "f142",
+    "unit": 3,
+    "theme": "Native American Timeline",
+    "front": "Treaty of Greenville",
+    "back": "1795 treaty in which Native nations ceded most of present-day Ohio after Fallen Timbers. It opened the Old Northwest to settlement.",
+    "videoKey": "early-republic-movement",
+    "year": 1795
+  },
+  {
+    "id": "f143",
+    "unit": 3,
+    "theme": "Native American Timeline",
+    "front": "Handsome Lake",
+    "back": "Seneca prophet whose religious revival, beginning in 1799, blended Iroquois traditions with some Christian ideas and urged temperance and farming. It helped the Seneca adapt to reservation life.",
+    "videoKey": "early-republic-movement",
+    "year": 1799
+  },
+  {
+    "id": "f144",
+    "unit": 3,
+    "theme": "Native American Timeline",
+    "front": "Tecumseh and Tenskwatawa",
+    "back": "Shawnee brothers who built a pan-Indian confederacy to resist U.S. expansion; the Prophet (Tenskwatawa) preached rejection of white ways. Tecumseh allied with Britain and was killed at the Thames in 1813.",
+    "videoKey": "war-of-1812",
+    "year": 1811
+  },
+  {
+    "id": "f145",
+    "unit": 3,
+    "theme": "Native American Timeline",
+    "front": "Battle of Tippecanoe",
+    "back": "1811 attack by William Henry Harrison on Prophetstown that weakened Tecumseh’s confederacy and made Americans blame Britain for arming Native peoples.",
+    "videoKey": "war-of-1812",
+    "year": 1811
+  },
+  {
+    "id": "f146",
+    "unit": 3,
+    "theme": "African American Timeline",
+    "front": "Dunmore’s Proclamation",
+    "back": "1775 offer by Virginia’s royal governor of freedom to enslaved people who fled Patriot masters to fight for Britain. Thousands escaped during the war.",
+    "videoKey": "american-revolution",
+    "year": 1775
+  },
+  {
+    "id": "f147",
+    "unit": 3,
+    "theme": "African American Timeline",
+    "front": "Gradual emancipation in the North",
+    "back": "Laws beginning with Pennsylvania (1780) that slowly ended slavery in northern states, often freeing only children born after a certain date once they reached adulthood. Revolutionary ideals in action.",
+    "videoKey": "revolutionary-ideals",
+    "year": 1780
+  },
+  {
+    "id": "f148",
+    "unit": 3,
+    "theme": "African American Timeline",
+    "front": "Three-Fifths Compromise",
+    "back": "1787 agreement to count three-fifths of enslaved people for representation and taxation. It boosted southern power in Congress and the Electoral College.",
+    "videoKey": "constitutional-convention",
+    "year": 1787
+  },
+  {
+    "id": "f149",
+    "unit": 3,
+    "theme": "African American Timeline",
+    "front": "Gabriel’s Rebellion",
+    "back": "1800 plot by Gabriel (often called Gabriel Prosser), an enslaved blacksmith near Richmond, to seize the city under the banner “Death or Liberty.” Betrayed, Gabriel and about 25 others were executed.",
+    "videoKey": "african-americans-early-republic",
+    "year": 1800
+  },
+  {
+    "id": "f150",
+    "unit": 3,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "Alien and Sedition Acts",
+    "back": "1798 Federalist laws lengthening the naturalization period, allowing deportation of “dangerous” aliens, and criminalizing false criticism of the government. They targeted Republican critics.",
+    "videoKey": "jefferson-era",
+    "year": 1798
+  },
+  {
+    "id": "f151",
+    "unit": 3,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "Virginia and Kentucky Resolutions",
+    "back": "1798 resolutions secretly written by Madison (Virginia) and Jefferson (Kentucky), arguing states could judge federal laws unconstitutional. The foundation of later nullification theory.",
+    "videoKey": "jefferson-era",
+    "year": 1798
+  },
+  {
+    "id": "f152",
+    "unit": 3,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "Hartford Convention",
+    "back": "1814–1815 meeting of New England Federalists opposing the War of 1812 and proposing constitutional amendments. Coming as the war ended, it made Federalists look disloyal and helped kill the party.",
+    "videoKey": "war-of-1812",
+    "year": 1814
+  },
+  {
+    "id": "f153",
+    "unit": 3,
+    "theme": "Political Parties",
+    "front": "Federalist Party",
+    "back": "First party (1790s), led by Hamilton and John Adams, favoring a strong central government, commerce, and ties to Britain. It was strongest in New England and collapsed after 1815.",
+    "videoKey": "jefferson-era"
+  },
+  {
+    "id": "f154",
+    "unit": 3,
+    "theme": "Political Parties",
+    "front": "Democratic-Republican Party",
+    "back": "Party founded in the 1790s by Jefferson and Madison, favoring states’ rights, strict construction, agriculture, and sympathy for France. It dominated national politics from 1800 to the 1820s.",
+    "videoKey": "jefferson-era"
+  },
+  {
+    "id": "f155",
+    "unit": 3,
+    "theme": "Political Parties",
+    "front": "Revolution of 1800",
+    "back": "Jefferson’s term for his election victory, the first peaceful transfer of power between parties. It proved the Constitution could survive partisan conflict.",
+    "videoKey": "jefferson-era",
+    "year": 1800
+  },
+  {
+    "id": "f156",
+    "unit": 3,
+    "theme": "Political Parties",
+    "front": "Twelfth Amendment",
+    "back": "1804 amendment requiring separate electoral votes for president and vice president, after the Jefferson-Burr tie of 1800.",
+    "videoKey": "jefferson-era",
+    "year": 1804
+  },
+  {
+    "id": "f157",
+    "unit": 3,
+    "theme": "Presidents",
+    "front": "George Washington (1789–1797)",
+    "back": "Domestic: created the cabinet, backed Hamilton’s program, crushed the Whiskey Rebellion. Foreign: Neutrality Proclamation, Jay and Pinckney Treaties, Farewell Address. He set the two-term precedent.",
+    "videoKey": "new-republic",
+    "year": 1789
+  },
+  {
+    "id": "f158",
+    "unit": 3,
+    "theme": "Presidents",
+    "front": "John Adams (1797–1801)",
+    "back": "Domestic: Alien and Sedition Acts, Fries’s Rebellion, “midnight judges.” Foreign: XYZ Affair, Quasi-War, and the Convention of 1800 peace with France.",
+    "videoKey": "world-stage",
+    "year": 1797
+  },
+  {
+    "id": "f159",
+    "unit": 3,
+    "theme": "Presidents",
+    "front": "Thomas Jefferson (1801–1809)",
+    "back": "Domestic: cut debt and military, repealed the whiskey tax, Louisiana Purchase, Lewis and Clark. Foreign: Barbary War, Chesapeake affair, Embargo Act.",
+    "videoKey": "jefferson-era",
+    "year": 1801
+  },
+  {
+    "id": "f160",
+    "unit": 3,
+    "theme": "Presidents",
+    "front": "James Madison (1809–1817)",
+    "back": "Foreign: Non-Intercourse Act, Macon’s Bill No. 2, War of 1812, Treaty of Ghent. Domestic: chartered the Second Bank (1816) and signed the Tariff of 1816, but vetoed the Bonus Bill (1817).",
+    "videoKey": "war-of-1812",
+    "year": 1809
+  },
+  {
+    "id": "f161",
+    "unit": 3,
+    "theme": "Wars",
+    "front": "Lexington and Concord",
+    "back": "April 1775 battles that began the Revolutionary War when British troops marched to seize colonial arms. Militia forced a bloody British retreat.",
+    "videoKey": "american-revolution",
+    "year": 1775
+  },
+  {
+    "id": "f162",
+    "unit": 3,
+    "theme": "Wars",
+    "front": "Battle of Saratoga",
+    "back": "1777 American victory in New York in which Burgoyne surrendered his army. The turning point of the Revolution because it brought the French alliance.",
+    "videoKey": "american-revolution",
+    "year": 1777
+  },
+  {
+    "id": "f163",
+    "unit": 3,
+    "theme": "Wars",
+    "front": "Battle of Yorktown",
+    "back": "1781 surrender of Cornwallis to Washington and French forces, with the French fleet blocking escape by sea. It effectively ended the war.",
+    "videoKey": "american-revolution",
+    "year": 1781
+  },
+  {
+    "id": "f164",
+    "unit": 3,
+    "theme": "Wars",
+    "front": "Quasi-War",
+    "back": "1798–1800 undeclared naval war with France following the XYZ Affair. Ended by the Convention of 1800.",
+    "videoKey": "world-stage",
+    "year": 1798
+  },
+  {
+    "id": "f165",
+    "unit": 3,
+    "theme": "Wars",
+    "front": "War of 1812",
+    "back": "1812–1815 war with Britain over impressment, trade restrictions, and British aid to Native peoples. It ended in a draw (Treaty of Ghent) but boosted nationalism.",
+    "videoKey": "war-of-1812",
+    "year": 1812
+  },
+  {
+    "id": "f166",
+    "unit": 3,
+    "theme": "Wars",
+    "front": "War Hawks",
+    "back": "Young congressmen, mostly from the South and West, such as Henry Clay and John C. Calhoun, who pushed for war with Britain in 1812.",
+    "videoKey": "war-of-1812",
+    "year": 1811
+  },
+  {
+    "id": "f167",
+    "unit": 3,
+    "theme": "Wars",
+    "front": "Battle of New Orleans",
+    "back": "January 1815 victory by Andrew Jackson over the British, fought after the Treaty of Ghent was signed. It made Jackson a hero and fed postwar nationalism.",
+    "videoKey": "war-of-1812",
+    "year": 1815
+  },
+  {
+    "id": "f168",
+    "unit": 3,
+    "theme": "Wars",
+    "front": "Treaty of Ghent",
+    "back": "December 1814 treaty ending the War of 1812 and restoring prewar boundaries. It did not mention impressment or neutral rights.",
+    "videoKey": "war-of-1812",
+    "year": 1814
+  },
+  {
+    "id": "f169",
+    "unit": 3,
+    "theme": "Rebellions",
+    "front": "Shays’ Rebellion",
+    "back": "1786–1787 uprising of indebted western Massachusetts farmers led by Daniel Shays, who closed courts to stop foreclosures. It exposed the Articles’ weakness and spurred the Constitutional Convention.",
+    "videoKey": "shays-rebellion",
+    "year": 1786
+  },
+  {
+    "id": "f170",
+    "unit": 3,
+    "theme": "Rebellions",
+    "front": "Daniel Shays",
+    "back": "Revolutionary War veteran and Massachusetts farmer who led the 1786–1787 rebellion against high taxes and debt collection.",
+    "videoKey": "shays-rebellion",
+    "year": 1786
+  },
+  {
+    "id": "f171",
+    "unit": 3,
+    "theme": "Rebellions",
+    "front": "Causes of Shays’ Rebellion",
+    "back": "Massachusetts demanded taxes in scarce hard money while farmers faced debts and foreclosure after the Revolution. The Confederation Congress could not help suppress the uprising.",
+    "videoKey": "shays-rebellion",
+    "year": 1786
+  },
+  {
+    "id": "f172",
+    "unit": 3,
+    "theme": "Rebellions",
+    "front": "Whiskey Rebellion",
+    "back": "1794 protest by western Pennsylvania farmers against Hamilton’s whiskey excise tax. Washington led about 13,000 militia to end it, proving the new government’s strength.",
+    "videoKey": "whiskey-rebellion",
+    "year": 1794
+  },
+  {
+    "id": "f173",
+    "unit": 3,
+    "theme": "Rebellions",
+    "front": "Significance of the Whiskey Rebellion",
+    "back": "Unlike the weak response to Shays’, the federal government enforced its laws with force in 1794. It also pushed westerners toward Jefferson’s Republicans.",
+    "videoKey": "whiskey-rebellion",
+    "year": 1794
+  },
+  {
+    "id": "f174",
+    "unit": 3,
+    "theme": "Rebellions",
+    "front": "Fries’s Rebellion",
+    "back": "1799 resistance by Pennsylvania German farmers to a federal direct tax on houses and land for the Quasi-War. Adams pardoned leader John Fries.",
+    "videoKey": "whiskey-rebellion",
+    "year": 1799
+  },
+  {
+    "id": "f175",
+    "unit": 3,
+    "theme": "Supreme Court",
+    "front": "Marbury v. Madison",
+    "back": "1803 case in which Chief Justice John Marshall established judicial review: the Supreme Court can strike down laws that violate the Constitution.",
+    "videoKey": "jefferson-era",
+    "year": 1803
+  },
+  {
+    "id": "f176",
+    "unit": 3,
+    "theme": "Supreme Court",
+    "front": "John Marshall",
+    "back": "Chief justice from 1801 to 1835 and a Federalist whose rulings strengthened the Supreme Court, the federal government, and contract rights.",
+    "videoKey": "jefferson-era",
+    "year": 1801
+  },
+  {
+    "id": "f177",
+    "unit": 4,
+    "theme": "Supreme Court",
+    "front": "McCulloch v. Maryland",
+    "back": "1819 Marshall Court ruling that Congress had implied power to create the Second Bank and that states could not tax it (“the power to tax involves the power to destroy”). Affirmed federal supremacy.",
+    "videoKey": "marshall-court",
+    "year": 1819
+  },
+  {
+    "id": "f178",
+    "unit": 4,
+    "theme": "Supreme Court",
+    "front": "Gibbons v. Ogden",
+    "back": "1824 ruling that Congress controls interstate commerce, striking down New York’s steamboat monopoly. It encouraged transportation and market growth.",
+    "videoKey": "marshall-court",
+    "year": 1824
+  },
+  {
+    "id": "f179",
+    "unit": 4,
+    "theme": "Supreme Court",
+    "front": "Dartmouth College v. Woodward",
+    "back": "1819 ruling that corporate charters are contracts that states cannot change. It protected businesses from state interference.",
+    "videoKey": "marshall-court",
+    "year": 1819
+  },
+  {
+    "id": "f180",
+    "unit": 4,
+    "theme": "Supreme Court",
+    "front": "Fletcher v. Peck",
+    "back": "1810 case, the first in which the Supreme Court struck down a state law, upholding land contracts under the contract clause (Yazoo land fraud).",
+    "videoKey": "marshall-court",
+    "year": 1810
+  },
+  {
+    "id": "f181",
+    "unit": 4,
+    "theme": "Supreme Court",
+    "front": "Cohens v. Virginia",
+    "back": "1821 ruling that the Supreme Court can review state court decisions involving federal law. It reinforced national judicial supremacy.",
+    "videoKey": "marshall-court",
+    "year": 1821
+  },
+  {
+    "id": "f182",
+    "unit": 4,
+    "theme": "Supreme Court",
+    "front": "Johnson v. M’Intosh",
+    "back": "1823 ruling that Native Americans could sell land only to the federal government, based on the “doctrine of discovery.” It limited Native land rights.",
+    "videoKey": "marshall-court",
+    "year": 1823
+  },
+  {
+    "id": "f183",
+    "unit": 4,
+    "theme": "Supreme Court",
+    "front": "Roger B. Taney",
+    "back": "Jackson appointee and chief justice from 1836 to 1864, who was more favorable to states’ rights than Marshall. He wrote Charles River Bridge (1837) and Dred Scott (1857).",
+    "videoKey": "jackson-federal-power",
+    "year": 1836
+  },
+  {
+    "id": "f184",
+    "unit": 4,
+    "theme": "Supreme Court",
+    "front": "Charles River Bridge v. Warren Bridge",
+    "back": "1837 Taney Court ruling that the public interest in competition outweighed an implied monopoly in an old charter. It favored new enterprise over established privilege.",
+    "videoKey": "jackson-federal-power",
+    "year": 1837
+  },
+  {
+    "id": "f185",
+    "unit": 4,
+    "theme": "Native American Timeline",
+    "front": "Cherokee Nation v. Georgia",
+    "back": "1831 ruling calling the Cherokee a “domestic dependent nation” that could not sue as a foreign state. It defined a unique status for Native nations.",
+    "videoKey": "indian-removal",
+    "year": 1831
+  },
+  {
+    "id": "f186",
+    "unit": 4,
+    "theme": "Native American Timeline",
+    "front": "Worcester v. Georgia",
+    "back": "1832 ruling that Georgia’s laws did not apply in Cherokee territory. Jackson refused to enforce it, and removal continued.",
+    "videoKey": "indian-removal",
+    "year": 1832
+  },
+  {
+    "id": "f187",
+    "unit": 4,
+    "theme": "Native American Timeline",
+    "front": "Indian Removal Act",
+    "back": "1830 law authorizing Jackson to exchange Native lands in the East for lands west of the Mississippi. It led to the forced removal of the Five Civilized Tribes.",
+    "videoKey": "indian-removal",
+    "year": 1830
+  },
+  {
+    "id": "f188",
+    "unit": 4,
+    "theme": "Native American Timeline",
+    "front": "Trail of Tears",
+    "back": "1838–1839 forced removal of the Cherokee to Indian Territory under the fraudulent Treaty of New Echota (1835). About 4,000 died.",
+    "videoKey": "indian-removal",
+    "year": 1838
+  },
+  {
+    "id": "f189",
+    "unit": 4,
+    "theme": "Native American Timeline",
+    "front": "Second Seminole War",
+    "back": "1835–1842 war in which Seminoles, joined by escaped enslaved people and led by Osceola and others, resisted removal from Florida. It was one of the costliest Indian wars.",
+    "videoKey": "indian-removal",
+    "year": 1835
+  },
+  {
+    "id": "f190",
+    "unit": 4,
+    "theme": "Native American Timeline",
+    "front": "Sequoyah and Cherokee adaptation",
+    "back": "Sequoyah created a Cherokee syllabary (completed 1821), leading to the Cherokee Phoenix newspaper and a written constitution (1827). The Cherokee were removed anyway.",
+    "videoKey": "indian-removal",
+    "year": 1821
+  },
+  {
+    "id": "f191",
+    "unit": 4,
+    "theme": "African American Timeline",
+    "front": "Cotton gin",
+    "back": "Invented by Eli Whitney in 1793, it quickly separated seeds from short-staple cotton. Cotton and slavery spread across the Deep South.",
+    "videoKey": "southern-society",
+    "year": 1793
+  },
+  {
+    "id": "f192",
+    "unit": 4,
+    "theme": "African American Timeline",
+    "front": "King Cotton",
+    "back": "By the 1830s cotton was the nation’s leading export, tying the slave South to northern textile mills, banks, and British factories.",
+    "videoKey": "southern-society"
+  },
+  {
+    "id": "f193",
+    "unit": 4,
+    "theme": "African American Timeline",
+    "front": "Domestic slave trade",
+    "back": "After the 1808 ban on importing slaves, about one million enslaved people were forcibly moved from the Upper South to the Deep South, breaking up families.",
+    "videoKey": "southern-society",
+    "year": 1808
+  },
+  {
+    "id": "f194",
+    "unit": 4,
+    "theme": "African American Timeline",
+    "front": "Denmark Vesey",
+    "back": "Free Black carpenter and AME church leader in Charleston accused of planning a large slave uprising in 1822. About 35 were executed, and restrictions on free Blacks tightened.",
+    "videoKey": "african-americans-early-republic",
+    "year": 1822
+  },
+  {
+    "id": "f195",
+    "unit": 4,
+    "theme": "African American Timeline",
+    "front": "Nat Turner’s Rebellion",
+    "back": "1831 revolt in Southampton County, Virginia, led by enslaved preacher Nat Turner, killing about 60 whites. Southern states then passed harsher slave codes, such as bans on teaching enslaved people to read.",
+    "videoKey": "southern-society",
+    "year": 1831
+  },
+  {
+    "id": "f196",
+    "unit": 4,
+    "theme": "African American Timeline",
+    "front": "African Methodist Episcopal (AME) Church",
+    "back": "Independent Black denomination founded by Richard Allen in Philadelphia in 1816. A center of free Black community life and antislavery activism.",
+    "videoKey": "african-americans-early-republic",
+    "year": 1816
+  },
+  {
+    "id": "f197",
+    "unit": 4,
+    "theme": "African American Timeline",
+    "front": "Missouri Compromise",
+    "back": "1820 deal admitting Missouri as a slave state and Maine as a free state, and banning slavery north of 36°30′ in the Louisiana Purchase. Jefferson called the crisis “a fire bell in the night.”",
+    "videoKey": "missouri-compromise",
+    "year": 1820
+  },
+  {
+    "id": "f198",
+    "unit": 4,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "Tariff of Abominations",
+    "back": "High protective tariff of 1828 that southerners blamed for raising prices and hurting cotton exports. It sparked the nullification movement.",
+    "videoKey": "nullification-crisis",
+    "year": 1828
+  },
+  {
+    "id": "f199",
+    "unit": 4,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "South Carolina Exposition and Protest",
+    "back": "1828 essay secretly written by Vice President John C. Calhoun arguing that a state could nullify an unconstitutional federal law such as the 1828 tariff.",
+    "videoKey": "nullification-crisis",
+    "year": 1828
+  },
+  {
+    "id": "f200",
+    "unit": 4,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "Webster-Hayne Debate",
+    "back": "1830 Senate debate in which Robert Hayne defended states’ rights and Daniel Webster answered: “Liberty and Union, now and forever, one and inseparable!”",
+    "videoKey": "nullification-crisis",
+    "year": 1830
+  },
+  {
+    "id": "f201",
+    "unit": 4,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "Ordinance of Nullification",
+    "back": "1832 South Carolina declaration that the tariffs of 1828 and 1832 were void in the state. Jackson called it treason.",
+    "videoKey": "nullification-crisis",
+    "year": 1832
+  },
+  {
+    "id": "f202",
+    "unit": 4,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "Force Bill",
+    "back": "1833 law authorizing Jackson to use the military to enforce federal tariffs in South Carolina.",
+    "videoKey": "nullification-crisis",
+    "year": 1833
+  },
+  {
+    "id": "f203",
+    "unit": 4,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "Compromise Tariff of 1833",
+    "back": "Henry Clay’s plan to lower tariff rates gradually over ten years. It ended the Nullification Crisis, and South Carolina repealed its ordinance.",
+    "videoKey": "nullification-crisis",
+    "year": 1833
+  },
+  {
+    "id": "f204",
+    "unit": 4,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "John C. Calhoun",
+    "back": "South Carolina leader who went from nationalist War Hawk to chief theorist of states’ rights, nullification, and the “concurrent majority,” and defended slavery as a “positive good.”",
+    "videoKey": "nullification-crisis",
+    "year": 1828
+  },
+  {
+    "id": "f205",
+    "unit": 4,
+    "theme": "Political Parties",
+    "front": "Era of Good Feelings",
+    "back": "Period of about 1817–1825 under Monroe with only one national party (Democratic-Republicans). Beneath it, sectional tensions grew (Panic of 1819, Missouri crisis).",
+    "videoKey": "regional-interests",
+    "year": 1817
+  },
+  {
+    "id": "f206",
+    "unit": 4,
+    "theme": "Political Parties",
+    "front": "Corrupt bargain",
+    "back": "Charge that in 1824 Henry Clay helped John Quincy Adams win the presidency in the House in exchange for becoming secretary of state. Jackson used it to win in 1828.",
+    "videoKey": "expanding-democracy",
+    "year": 1824
+  },
+  {
+    "id": "f207",
+    "unit": 4,
+    "theme": "Political Parties",
+    "front": "Democratic Party (Jacksonian)",
+    "back": "Party built by Martin Van Buren around Andrew Jackson in the late 1820s. It favored limited federal government, opposed the national bank, and supported westward expansion.",
+    "videoKey": "expanding-democracy"
+  },
+  {
+    "id": "f208",
+    "unit": 4,
+    "theme": "Political Parties",
+    "front": "Whig Party",
+    "back": "Party formed around 1834 in opposition to “King Andrew” Jackson. Led by Clay and Webster, it supported the American System and moral reform. It collapsed in the 1850s over slavery.",
+    "videoKey": "jackson-federal-power",
+    "year": 1834
+  },
+  {
+    "id": "f209",
+    "unit": 4,
+    "theme": "Political Parties",
+    "front": "Anti-Masonic Party",
+    "back": "Third party that held the first national nominating convention in 1831, a democratic change soon adopted by the major parties.",
+    "videoKey": "expanding-democracy",
+    "year": 1831
+  },
+  {
+    "id": "f210",
+    "unit": 4,
+    "theme": "Political Parties",
+    "front": "Second Party System",
+    "back": "Democrats vs. Whigs, about 1828–1854, featuring mass campaigns, conventions, and high turnout among white men after property requirements fell.",
+    "videoKey": "expanding-democracy"
+  },
+  {
+    "id": "f211",
+    "unit": 4,
+    "theme": "Presidents",
+    "front": "James Monroe (1817–1825)",
+    "back": "Domestic: Era of Good Feelings, Missouri Compromise, Panic of 1819. Foreign: Rush-Bagot, Convention of 1818, Adams-Onís Treaty, Monroe Doctrine.",
+    "videoKey": "regional-interests",
+    "year": 1817
+  },
+  {
+    "id": "f212",
+    "unit": 4,
+    "theme": "Presidents",
+    "front": "John Quincy Adams (1825–1829)",
+    "back": "Domestic: ambitious federal program of roads, canals, and a national university, blocked by Jacksonians; Tariff of 1828. Earlier, as secretary of state, he wrote the Monroe Doctrine.",
+    "videoKey": "expanding-democracy",
+    "year": 1825
+  },
+  {
+    "id": "f213",
+    "unit": 4,
+    "theme": "Presidents",
+    "front": "Andrew Jackson (1829–1837)",
+    "back": "Domestic: spoils system, Indian Removal, Bank War veto, Maysville Road veto, Nullification Crisis, Specie Circular. Celebrated as champion of the “common man” but called “King Andrew” by critics.",
+    "videoKey": "jackson-federal-power",
+    "year": 1829
+  },
+  {
+    "id": "f214",
+    "unit": 4,
+    "theme": "Presidents",
+    "front": "Bank War",
+    "back": "Jackson’s 1832 veto of the Second Bank’s recharter and removal of federal deposits to “pet banks.” It helped create the Whig Party and contributed to the Panic of 1837.",
+    "videoKey": "jackson-federal-power",
+    "year": 1832
+  },
+  {
+    "id": "f215",
+    "unit": 4,
+    "theme": "Presidents",
+    "front": "Martin Van Buren (1837–1841)",
+    "back": "Jackson’s successor, who faced the Panic of 1837 and created the Independent Treasury. Nicknamed “Martin Van Ruin”; later the Free Soil candidate in 1848.",
+    "videoKey": "jackson-federal-power",
+    "year": 1837
+  },
+  {
+    "id": "f216",
+    "unit": 4,
+    "theme": "Presidents",
+    "front": "William Henry Harrison (1841)",
+    "back": "Whig hero of Tippecanoe who won with the 1840 “log cabin and hard cider” campaign, then died about a month after taking office.",
+    "videoKey": "expanding-democracy",
+    "year": 1841
+  },
+  {
+    "id": "f217",
+    "unit": 4,
+    "theme": "Presidents",
+    "front": "John Tyler (1841–1845)",
+    "back": "Harrison’s successor (“His Accidency”), who vetoed Whig bank bills and was expelled from the party. Signed the Webster-Ashburton Treaty (1842) and Texas annexation (1845).",
+    "videoKey": "manifest-destiny",
+    "year": 1841
+  },
+  {
+    "id": "f218",
+    "unit": 4,
+    "theme": "Foreign Affairs",
+    "front": "Rush-Bagot Agreement",
+    "back": "1817 U.S.–British agreement limiting naval forces on the Great Lakes. It began a demilitarized U.S.–Canada border.",
+    "videoKey": "world-stage",
+    "year": 1817
+  },
+  {
+    "id": "f219",
+    "unit": 4,
+    "theme": "Foreign Affairs",
+    "front": "Convention of 1818",
+    "back": "U.S.–British agreement setting the border at the 49th parallel to the Rockies and allowing joint occupation of Oregon.",
+    "videoKey": "world-stage",
+    "year": 1818
+  },
+  {
+    "id": "f220",
+    "unit": 4,
+    "theme": "Foreign Affairs",
+    "front": "Monroe Doctrine",
+    "back": "1823 declaration, written largely by John Quincy Adams, that the Americas were closed to further European colonization and that the U.S. would stay out of European affairs.",
+    "videoKey": "monroe-doctrine",
+    "year": 1823
+  },
+  {
+    "id": "f221",
+    "unit": 4,
+    "theme": "Foreign Affairs",
+    "front": "Adams-Onís Treaty",
+    "back": "1819 treaty in which Spain ceded Florida to the U.S. and set a boundary to the Pacific; the U.S. gave up claims to Texas.",
+    "videoKey": "world-stage",
+    "year": 1819
+  },
+  {
+    "id": "f222",
+    "unit": 4,
+    "theme": "Foreign Affairs",
+    "front": "Webster-Ashburton Treaty",
+    "back": "1842 treaty with Britain settling the Maine–Canada boundary and other border disputes.",
+    "videoKey": "world-stage",
+    "year": 1842
+  },
+  {
+    "id": "f223",
+    "unit": 4,
+    "theme": "Territorial Expansion",
+    "front": "Acquisition of Florida",
+    "back": "After Jackson’s 1818 raid during the First Seminole War showed Spain’s weakness, Spain ceded Florida in the Adams-Onís Treaty (1819).",
+    "videoKey": "world-stage",
+    "year": 1819
+  },
+  {
+    "id": "f224",
+    "unit": 4,
+    "theme": "Territorial Expansion",
+    "front": "Texas Revolution",
+    "back": "1835–1836 revolt of American settlers (Texians) and Tejanos against Mexico, including the Alamo and the victory at San Jacinto. Texas became an independent republic until 1845.",
+    "videoKey": "manifest-destiny",
+    "year": 1836
+  },
+  {
+    "id": "f225",
+    "unit": 4,
+    "theme": "Debate",
+    "front": "American System",
+    "back": "Henry Clay’s plan (1810s–1830s) of a protective tariff, a national bank, and internal improvements to build a national economy, echoing Hamilton’s vision.",
+    "videoKey": "market-industrialization"
+  },
+  {
+    "id": "f226",
+    "unit": 4,
+    "theme": "Debate",
+    "front": "Second Bank of the United States",
+    "back": "National bank chartered in 1816 for 20 years, upheld in McCulloch v. Maryland, and destroyed by Jackson’s Bank War.",
+    "videoKey": "market-industrialization",
+    "year": 1816
+  },
+  {
+    "id": "f227",
+    "unit": 4,
+    "theme": "Debate",
+    "front": "Erie Canal",
+    "back": "State-funded canal completed in 1825 linking the Great Lakes to the Hudson River and New York City. It slashed shipping costs and tied the West to the Northeast.",
+    "videoKey": "market-industrialization",
+    "year": 1825
+  },
+  {
+    "id": "f228",
+    "unit": 4,
+    "theme": "Debate",
+    "front": "Lowell system",
+    "back": "Massachusetts textile mills (1820s–1840s) employing young New England farm women in supervised boardinghouses. An early example of factory wage labor; workers struck in the 1830s.",
+    "videoKey": "market-society",
+    "year": 1823
+  },
+  {
+    "id": "f229",
+    "unit": 4,
+    "theme": "Debate",
+    "front": "Market Revolution",
+    "back": "Early-1800s transformation driven by canals, steamboats, railroads, and factories that drew Americans into a national market economy. It created regional specialization and a wage-labor class.",
+    "videoKey": "market-industrialization"
+  },
+  {
+    "id": "f230",
+    "unit": 4,
+    "theme": "Debate",
+    "front": "Panic of 1819",
+    "back": "First major U.S. financial crisis, caused by speculation and the Second Bank’s credit tightening. It fueled resentment of banks and later Jacksonian politics.",
+    "videoKey": "market-industrialization",
+    "year": 1819
+  },
+  {
+    "id": "f231",
+    "unit": 5,
+    "theme": "Reforms",
+    "front": "Second Great Awakening",
+    "back": "Protestant revivals (about 1800–1840s) emphasizing free will, personal salvation, and perfectionism. They inspired reform movements like temperance and abolition.",
+    "videoKey": "second-great-awakening"
+  },
+  {
+    "id": "f232",
+    "unit": 5,
+    "theme": "Reforms",
+    "front": "Charles G. Finney",
+    "back": "Leading revivalist of the Second Great Awakening in New York’s “burned-over district” in the 1820s–1830s. He taught that people could choose salvation and should reform society.",
+    "videoKey": "second-great-awakening"
+  },
+  {
+    "id": "f233",
+    "unit": 5,
+    "theme": "Reforms",
+    "front": "Temperance movement",
+    "back": "Campaign to reduce or ban alcohol, organized by the American Temperance Society (1826). Maine passed the first statewide prohibition law in 1851.",
+    "videoKey": "age-of-reform",
+    "year": 1826
+  },
+  {
+    "id": "f234",
+    "unit": 5,
+    "theme": "Reforms",
+    "front": "Horace Mann",
+    "back": "Massachusetts education reformer of the 1830s–1840s who championed free, tax-supported common schools to create good citizens.",
+    "videoKey": "age-of-reform",
+    "year": 1837
+  },
+  {
+    "id": "f235",
+    "unit": 5,
+    "theme": "Reforms",
+    "front": "Dorothea Dix",
+    "back": "Reformer of the 1840s who exposed the mistreatment of the mentally ill and persuaded states to build asylums.",
+    "videoKey": "age-of-reform",
+    "year": 1843
+  },
+  {
+    "id": "f236",
+    "unit": 5,
+    "theme": "Reforms",
+    "front": "Seneca Falls Convention",
+    "back": "1848 women’s rights convention organized by Elizabeth Cady Stanton and Lucretia Mott. It issued the Declaration of Sentiments, which demanded rights including suffrage.",
+    "videoKey": "age-of-reform",
+    "year": 1848
+  },
+  {
+    "id": "f237",
+    "unit": 5,
+    "theme": "Reforms",
+    "front": "Transcendentalism",
+    "back": "1830s–1850s movement led by Emerson and Thoreau stressing individualism, self-reliance, and truth found through nature and intuition.",
+    "videoKey": "american-culture",
+    "year": 1836
+  },
+  {
+    "id": "f238",
+    "unit": 5,
+    "theme": "Reforms",
+    "front": "Henry David Thoreau / “Civil Disobedience”",
+    "back": "Thoreau refused to pay taxes supporting the Mexican War and slavery, and his 1849 essay defended nonviolent resistance to unjust laws.",
+    "videoKey": "american-culture",
+    "year": 1849
+  },
+  {
+    "id": "f239",
+    "unit": 5,
+    "theme": "Reforms",
+    "front": "Utopian communities",
+    "back": "Experimental communities like Brook Farm, Oneida, New Harmony, and the Shakers that sought ideal societies as alternatives to market competition. Most were short-lived.",
+    "videoKey": "age-of-reform",
+    "year": 1841
+  },
+  {
+    "id": "f240",
+    "unit": 5,
+    "theme": "Reforms",
+    "front": "Mormons (Latter-day Saints)",
+    "back": "Church founded by Joseph Smith in 1830. Persecuted for their beliefs, members migrated to Utah under Brigham Young in 1847.",
+    "videoKey": "second-great-awakening",
+    "year": 1830
+  },
+  {
+    "id": "f241",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "William Lloyd Garrison / The Liberator",
+    "back": "Abolitionist who began publishing The Liberator in 1831 and demanded immediate, uncompensated emancipation. He co-founded the American Anti-Slavery Society (1833).",
+    "videoKey": "age-of-reform",
+    "year": 1831
+  },
+  {
+    "id": "f242",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Frederick Douglass",
+    "back": "Escaped slave who became the most famous Black abolitionist, publishing his Narrative (1845) and The North Star. He later advised Lincoln and pressed for Black enlistment.",
+    "videoKey": "age-of-reform",
+    "year": 1845
+  },
+  {
+    "id": "f243",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "American Colonization Society",
+    "back": "Group founded in 1816 to send free Black Americans to Africa, leading to Liberia. Most free Black people rejected it as a way to remove them.",
+    "videoKey": "age-of-reform",
+    "year": 1816
+  },
+  {
+    "id": "f244",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Gag rule",
+    "back": "1836–1844 House rule automatically tabling antislavery petitions. John Quincy Adams fought it as a violation of free speech and petition rights.",
+    "videoKey": "age-of-reform",
+    "year": 1836
+  },
+  {
+    "id": "f245",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Proslavery “positive good” argument",
+    "back": "1830s argument, voiced by John C. Calhoun in 1837, that slavery benefited enslaved people and society. It replaced the earlier “necessary evil” defense.",
+    "videoKey": "southern-society",
+    "year": 1837
+  },
+  {
+    "id": "f246",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Wilmot Proviso",
+    "back": "1846 proposal to ban slavery in any territory won from Mexico. It passed the House but failed in the Senate, and it sharpened sectional divisions.",
+    "videoKey": "mexican-american-war",
+    "year": 1846
+  },
+  {
+    "id": "f247",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Compromise of 1850",
+    "back": "Package admitting California as a free state, using popular sovereignty in Utah and New Mexico, ending the slave trade in D.C., and passing a stronger Fugitive Slave Act.",
+    "videoKey": "compromise-1850",
+    "year": 1850
+  },
+  {
+    "id": "f248",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Fugitive Slave Act of 1850",
+    "back": "Law requiring northerners to help return escaped slaves and denying accused fugitives jury trials. It radicalized many northerners against slavery.",
+    "videoKey": "compromise-1850",
+    "year": 1850
+  },
+  {
+    "id": "f249",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Uncle Tom’s Cabin",
+    "back": "1852 novel by Harriet Beecher Stowe depicting slavery’s cruelty. It turned many northerners against slavery and outraged southerners.",
+    "videoKey": "sectional-differences",
+    "year": 1852
+  },
+  {
+    "id": "f250",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Kansas-Nebraska Act",
+    "back": "1854 law by Stephen Douglas allowing popular sovereignty in Kansas and Nebraska, repealing the Missouri Compromise line. It led to Bleeding Kansas and the Republican Party.",
+    "videoKey": "failure-of-compromise",
+    "year": 1854
+  },
+  {
+    "id": "f251",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Lincoln-Douglas Debates",
+    "back": "1858 Illinois Senate debates in which Lincoln opposed slavery’s expansion and Douglas defended popular sovereignty (Freeport Doctrine). Douglas won the seat, but Lincoln gained national fame.",
+    "videoKey": "lincoln-douglas",
+    "year": 1858
+  },
+  {
+    "id": "f252",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "John Brown’s Raid",
+    "back": "1859 attack on the federal arsenal at Harpers Ferry, Virginia, to spark a slave uprising. Brown was hanged; northern sympathy for him terrified the South.",
+    "videoKey": "john-brown",
+    "year": 1859
+  },
+  {
+    "id": "f253",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Emancipation Proclamation",
+    "back": "Order effective January 1, 1863, freeing enslaved people in Confederate areas still in rebellion. It made emancipation a war aim and allowed Black men to enlist.",
+    "videoKey": "civil-war-policies",
+    "year": 1863
+  },
+  {
+    "id": "f254",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "54th Massachusetts Infantry",
+    "back": "One of the first Black Union regiments, led by Col. Robert Gould Shaw. Its 1863 assault on Fort Wagner proved Black soldiers’ courage. About 180,000 Black men served in the Union army.",
+    "videoKey": "civil-war-military",
+    "year": 1863
+  },
+  {
+    "id": "f255",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Thirteenth Amendment",
+    "back": "Ratified in 1865, it abolished slavery except as punishment for a crime.",
+    "videoKey": "reconstruction",
+    "year": 1865
+  },
+  {
+    "id": "f256",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Fourteenth Amendment",
+    "back": "Ratified in 1868, it made all persons born in the U.S. citizens and guaranteed due process and equal protection of the laws, overturning Dred Scott on citizenship.",
+    "videoKey": "reconstruction",
+    "year": 1868
+  },
+  {
+    "id": "f257",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Fifteenth Amendment",
+    "back": "Ratified in 1870, it barred denying the vote on account of race, color, or previous condition of servitude. It did not cover women or ban literacy tests and poll taxes.",
+    "videoKey": "reconstruction",
+    "year": 1870
+  },
+  {
+    "id": "f258",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Black Codes",
+    "back": "1865–1866 southern laws restricting freedpeople’s rights and forcing them into labor contracts. They helped trigger Congressional Reconstruction.",
+    "videoKey": "reconstruction",
+    "year": 1865
+  },
+  {
+    "id": "f259",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Reconstruction Acts (Congressional Reconstruction)",
+    "back": "1867 laws dividing the South into five military districts and requiring new state constitutions with Black male suffrage and ratification of the Fourteenth Amendment.",
+    "videoKey": "reconstruction",
+    "year": 1867
+  },
+  {
+    "id": "f260",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Freedmen’s Bureau",
+    "back": "Federal agency created in 1865 to aid freedpeople with food, schools, and labor contracts. It helped found many Black schools and colleges.",
+    "videoKey": "reconstruction",
+    "year": 1865
+  },
+  {
+    "id": "f261",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Sharecropping",
+    "back": "Postwar system in which families farmed others’ land for a share of the crop. It often trapped Black and poor white farmers in debt.",
+    "videoKey": "reconstruction"
+  },
+  {
+    "id": "f262",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Compromise of 1877",
+    "back": "Informal deal settling the disputed 1876 election: Hayes became president and federal troops left the South. It ended Reconstruction.",
+    "videoKey": "failure-reconstruction",
+    "year": 1877
+  },
+  {
+    "id": "f263",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Plessy v. Ferguson",
+    "back": "1896 Supreme Court case upholding segregation under “separate but equal.” Justice Harlan dissented (“Our Constitution is color-blind”). It was overturned by Brown v. Board in 1954.",
+    "videoKey": "plessy-jim-crow",
+    "year": 1896
+  },
+  {
+    "id": "f264",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "Booker T. Washington",
+    "back": "Founder of the Tuskegee Institute (1881) who urged vocational education and economic self-help, accepting segregation for now in his 1895 Atlanta Compromise speech.",
+    "videoKey": "washington-dubois",
+    "year": 1895
+  },
+  {
+    "id": "f265",
+    "unit": 5,
+    "theme": "African American Timeline",
+    "front": "W.E.B. Du Bois",
+    "back": "Harvard-educated scholar who demanded full civil rights and higher education for the “Talented Tenth.” He wrote The Souls of Black Folk (1903) and helped found the NAACP (1909).",
+    "videoKey": "washington-dubois",
+    "year": 1903
+  },
+  {
+    "id": "f266",
+    "unit": 5,
+    "theme": "Territorial Expansion",
+    "front": "Manifest Destiny",
+    "back": "Belief, named by John L. O’Sullivan in 1845, that the U.S. was destined to expand across the continent. It justified the annexation of Texas, Oregon, and the Mexican Cession.",
+    "videoKey": "manifest-destiny",
+    "year": 1845
+  },
+  {
+    "id": "f267",
+    "unit": 5,
+    "theme": "Territorial Expansion",
+    "front": "Annexation of Texas",
+    "back": "1845 annexation by joint resolution of Congress, after a treaty failed in the Senate. It led directly to war with Mexico.",
+    "videoKey": "manifest-destiny",
+    "year": 1845
+  },
+  {
+    "id": "f268",
+    "unit": 5,
+    "theme": "Territorial Expansion",
+    "front": "Oregon Treaty",
+    "back": "1846 treaty with Britain dividing the Oregon Country at the 49th parallel, despite the slogan “Fifty-four forty or fight.”",
+    "videoKey": "manifest-destiny",
+    "year": 1846
+  },
+  {
+    "id": "f269",
+    "unit": 5,
+    "theme": "Territorial Expansion",
+    "front": "Mexican Cession",
+    "back": "Land ceded by Mexico in the 1848 Treaty of Guadalupe Hidalgo, including California, Nevada, Utah, and most of Arizona and New Mexico. It reopened the slavery debate.",
+    "videoKey": "mexican-american-war",
+    "year": 1848
+  },
+  {
+    "id": "f270",
+    "unit": 5,
+    "theme": "Territorial Expansion",
+    "front": "Gadsden Purchase",
+    "back": "1853 purchase of southern Arizona and New Mexico from Mexico for $10 million to build a southern transcontinental railroad route.",
+    "videoKey": "manifest-destiny",
+    "year": 1853
+  },
+  {
+    "id": "f271",
+    "unit": 5,
+    "theme": "Territorial Expansion",
+    "front": "California Gold Rush",
+    "back": "1849 rush of migrants after gold was found at Sutter’s Mill in 1848. California’s fast push for free statehood led to the Compromise of 1850.",
+    "videoKey": "compromise-1850",
+    "year": 1849
+  },
+  {
+    "id": "f272",
+    "unit": 5,
+    "theme": "Territorial Expansion",
+    "front": "Alaska Purchase",
+    "back": "1867 purchase from Russia for $7.2 million by Secretary of State William Seward, mocked as “Seward’s Folly.”",
+    "videoKey": "reconstruction",
+    "year": 1867
+  },
+  {
+    "id": "f273",
+    "unit": 5,
+    "theme": "Wars",
+    "front": "Mexican-American War",
+    "back": "1846–1848 war sparked by Texas annexation and the disputed Nueces–Rio Grande border. The U.S. won the Mexican Cession, which reopened the slavery question.",
+    "videoKey": "mexican-american-war",
+    "year": 1846
+  },
+  {
+    "id": "f274",
+    "unit": 5,
+    "theme": "Wars",
+    "front": "Treaty of Guadalupe Hidalgo",
+    "back": "1848 treaty ending the Mexican-American War. Mexico ceded about half its territory and accepted the Rio Grande border for $15 million.",
+    "videoKey": "mexican-american-war",
+    "year": 1848
+  },
+  {
+    "id": "f275",
+    "unit": 5,
+    "theme": "Wars",
+    "front": "Spot Resolutions",
+    "back": "1847 resolutions by Congressman Abraham Lincoln demanding that Polk identify the “spot” where American blood was shed. They reflected Whig opposition to the war.",
+    "videoKey": "mexican-american-war",
+    "year": 1847
+  },
+  {
+    "id": "f276",
+    "unit": 5,
+    "theme": "Wars",
+    "front": "Fort Sumter",
+    "back": "Federal fort in Charleston Harbor fired on by Confederates in April 1861, starting the Civil War.",
+    "videoKey": "election-1860",
+    "year": 1861
+  },
+  {
+    "id": "f277",
+    "unit": 5,
+    "theme": "Wars",
+    "front": "Battle of Antietam",
+    "back": "September 1862 battle in Maryland, the bloodiest single day in American history. It stopped Lee’s first invasion of the North and allowed Lincoln to issue the preliminary Emancipation Proclamation.",
+    "videoKey": "civil-war-military",
+    "year": 1862
+  },
+  {
+    "id": "f278",
+    "unit": 5,
+    "theme": "Wars",
+    "front": "Gettysburg and Vicksburg",
+    "back": "July 1863 Union victories, the turning point of the Civil War: Lee’s invasion was stopped, and Grant took control of the Mississippi River.",
+    "videoKey": "civil-war-military",
+    "year": 1863
+  },
+  {
+    "id": "f279",
+    "unit": 5,
+    "theme": "Wars",
+    "front": "Sherman’s March to the Sea",
+    "back": "Late 1864 campaign from Atlanta to Savannah using total war against southern resources. Atlanta’s fall helped re-elect Lincoln.",
+    "videoKey": "civil-war-military",
+    "year": 1864
+  },
+  {
+    "id": "f280",
+    "unit": 5,
+    "theme": "Wars",
+    "front": "Appomattox Court House",
+    "back": "Site where Lee surrendered to Grant on April 9, 1865, effectively ending the Civil War.",
+    "videoKey": "civil-war-military",
+    "year": 1865
+  },
+  {
+    "id": "f281",
+    "unit": 5,
+    "theme": "Political Parties",
+    "front": "Free Soil Party",
+    "back": "Party of 1848 opposing slavery’s expansion into the territories (“Free Soil, Free Speech, Free Labor, and Free Men”). It nominated Martin Van Buren.",
+    "videoKey": "compromise-1850",
+    "year": 1848
+  },
+  {
+    "id": "f282",
+    "unit": 5,
+    "theme": "Political Parties",
+    "front": "Know-Nothing (American) Party",
+    "back": "1850s nativist party opposed to Catholic immigrants. It briefly won major victories, then split over slavery; Millard Fillmore was its 1856 candidate.",
+    "videoKey": "sectional-differences",
+    "year": 1854
+  },
+  {
+    "id": "f283",
+    "unit": 5,
+    "theme": "Political Parties",
+    "front": "Republican Party",
+    "back": "Founded in 1854 in reaction to the Kansas-Nebraska Act and opposed to the expansion of slavery (free soil and free labor). It won the presidency with Lincoln in 1860.",
+    "videoKey": "failure-of-compromise",
+    "year": 1854
+  },
+  {
+    "id": "f284",
+    "unit": 5,
+    "theme": "Political Parties",
+    "front": "Election of 1860",
+    "back": "Four-way race: Lincoln (Republican), Douglas (Northern Democrat), Breckinridge (Southern Democrat), and Bell (Constitutional Union). Lincoln won with about 40 percent of the popular vote, and secession followed.",
+    "videoKey": "election-1860",
+    "year": 1860
+  },
+  {
+    "id": "f285",
+    "unit": 5,
+    "theme": "Political Parties",
+    "front": "Radical Republicans",
+    "back": "Republicans like Thaddeus Stevens and Charles Sumner who sought to remake the South and protect freedpeople’s rights. They led Congressional Reconstruction and Johnson’s impeachment.",
+    "videoKey": "reconstruction"
+  },
+  {
+    "id": "f286",
+    "unit": 5,
+    "theme": "Political Parties",
+    "front": "Liberty Party",
+    "back": "First antislavery political party, which ran James G. Birney for president in 1840 and 1844.",
+    "videoKey": "age-of-reform",
+    "year": 1840
+  },
+  {
+    "id": "f287",
+    "unit": 5,
+    "theme": "Presidents",
+    "front": "James K. Polk (1845–1849)",
+    "back": "Expansionist Democrat: Oregon Treaty, Mexican-American War and Mexican Cession, Walker Tariff (lower rates), Independent Treasury restored. He served one term as promised.",
+    "videoKey": "manifest-destiny",
+    "year": 1845
+  },
+  {
+    "id": "f288",
+    "unit": 5,
+    "theme": "Presidents",
+    "front": "Zachary Taylor and Millard Fillmore (1849–1853)",
+    "back": "Taylor, a war hero, opposed the Compromise of 1850 and died in 1850; Fillmore signed it. Fillmore also sent Commodore Perry to open Japan.",
+    "videoKey": "compromise-1850",
+    "year": 1849
+  },
+  {
+    "id": "f289",
+    "unit": 5,
+    "theme": "Presidents",
+    "front": "Franklin Pierce (1853–1857)",
+    "back": "Democrat who signed the Kansas-Nebraska Act, made the Gadsden Purchase, and was tied to the Ostend Manifesto on Cuba.",
+    "videoKey": "failure-of-compromise",
+    "year": 1853
+  },
+  {
+    "id": "f290",
+    "unit": 5,
+    "theme": "Presidents",
+    "front": "James Buchanan (1857–1861)",
+    "back": "Democrat who backed the Dred Scott decision and the proslavery Lecompton Constitution, and failed to stop secession in 1860–1861.",
+    "videoKey": "failure-of-compromise",
+    "year": 1857
+  },
+  {
+    "id": "f291",
+    "unit": 5,
+    "theme": "Presidents",
+    "front": "Abraham Lincoln (1861–1865)",
+    "back": "Preserved the Union; suspended habeas corpus; issued the Emancipation Proclamation; signed the Homestead, Morrill, and Pacific Railway Acts (1862); proposed the Ten Percent Plan. Assassinated in April 1865.",
+    "videoKey": "civil-war-policies",
+    "year": 1861
+  },
+  {
+    "id": "f292",
+    "unit": 5,
+    "theme": "Presidents",
+    "front": "Andrew Johnson (1865–1869)",
+    "back": "Southern Unionist whose lenient Reconstruction allowed Black Codes. He vetoed civil rights bills and was impeached in 1868, then acquitted by one vote. Alaska was purchased during his term.",
+    "videoKey": "reconstruction",
+    "year": 1865
+  },
+  {
+    "id": "f293",
+    "unit": 5,
+    "theme": "Presidents",
+    "front": "Ulysses S. Grant (1869–1877)",
+    "back": "Union general turned president who enforced the Ku Klux Klan Act (1871) and the Fifteenth Amendment, but whose terms included scandals (Whiskey Ring) and the Panic of 1873.",
+    "videoKey": "failure-reconstruction",
+    "year": 1869
+  },
+  {
+    "id": "f294",
+    "unit": 5,
+    "theme": "Supreme Court",
+    "front": "Dred Scott v. Sandford",
+    "back": "1857 Taney Court ruling that Black Americans were not citizens and that Congress could not ban slavery in territories, voiding the Missouri Compromise. It inflamed sectional conflict.",
+    "videoKey": "taney-court",
+    "year": 1857
+  },
+  {
+    "id": "f295",
+    "unit": 5,
+    "theme": "Supreme Court",
+    "front": "Prigg v. Pennsylvania",
+    "back": "1842 ruling that enforcing fugitive slave recovery was a federal job, so states did not have to help. Northern states responded with personal liberty laws.",
+    "videoKey": "taney-court",
+    "year": 1842
+  },
+  {
+    "id": "f296",
+    "unit": 5,
+    "theme": "Supreme Court",
+    "front": "Ableman v. Booth",
+    "back": "1859 Taney Court ruling that Wisconsin courts could not block enforcement of the Fugitive Slave Act, affirming federal supremacy.",
+    "videoKey": "taney-court",
+    "year": 1859
+  },
+  {
+    "id": "f297",
+    "unit": 5,
+    "theme": "Supreme Court",
+    "front": "United States v. The Amistad",
+    "back": "1841 Supreme Court ruling freeing Africans who had seized the Spanish slave ship Amistad, after John Quincy Adams argued their case.",
+    "videoKey": "taney-court",
+    "year": 1841
+  },
+  {
+    "id": "f298",
+    "unit": 5,
+    "theme": "Native American Timeline",
+    "front": "Fort Laramie Treaty (1851)",
+    "back": "Treaty assigning territories to Plains nations to protect overland trails, an early step toward the reservation system.",
+    "videoKey": "west-1870s",
+    "year": 1851
+  },
+  {
+    "id": "f299",
+    "unit": 5,
+    "theme": "Native American Timeline",
+    "front": "Sand Creek Massacre",
+    "back": "1864 attack by Colorado militia under John Chivington on a peaceful Cheyenne and Arapaho camp, killing mostly women, children, and elderly. It fueled Plains wars.",
+    "videoKey": "west-1870s",
+    "year": 1864
+  },
+  {
+    "id": "f300",
+    "unit": 5,
+    "theme": "Native American Timeline",
+    "front": "Battle of the Little Bighorn",
+    "back": "1876 victory of Lakota and Cheyenne warriors under Sitting Bull and Crazy Horse over George Custer’s 7th Cavalry, after the U.S. tried to take the Black Hills.",
+    "videoKey": "west-1870s",
+    "year": 1876
+  },
+  {
+    "id": "f301",
+    "unit": 5,
+    "theme": "Native American Timeline",
+    "front": "Destruction of the buffalo",
+    "back": "Commercial hunters killed millions of bison in the 1870s–1880s, destroying the economic base of Plains peoples and forcing them onto reservations.",
+    "videoKey": "west-1870s"
+  },
+  {
+    "id": "f302",
+    "unit": 5,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "Secession of South Carolina",
+    "back": "December 20, 1860, after Lincoln’s election; six more Deep South states followed before his inauguration. Secessionists cited states’ rights and the protection of slavery.",
+    "videoKey": "election-1860",
+    "year": 1860
+  },
+  {
+    "id": "f303",
+    "unit": 5,
+    "theme": "Nullification / States' Rights vs Nationalism",
+    "front": "Personal liberty laws",
+    "back": "Northern state laws of the 1840s–1850s forbidding state officials to help capture fugitives. A northern use of states’ rights against slavery.",
+    "videoKey": "compromise-1850",
+    "year": 1850
+  },
+  {
+    "id": "f304",
+    "unit": 5,
+    "theme": "Foreign Affairs",
+    "front": "Trent Affair",
+    "back": "1861 crisis in which a Union ship seized two Confederate envoys from the British ship Trent. Lincoln released them to avoid war with Britain.",
+    "videoKey": "civil-war-policies",
+    "year": 1861
+  },
+  {
+    "id": "f305",
+    "unit": 5,
+    "theme": "Foreign Affairs",
+    "front": "Ostend Manifesto",
+    "back": "1854 secret memo by U.S. diplomats urging the purchase or seizure of Cuba from Spain. Northerners denounced it as a slave-power plot.",
+    "videoKey": "failure-of-compromise",
+    "year": 1854
+  }
+]
